@@ -141,6 +141,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,model
 HOST-SUFFIX,antigravity-unleash.goog,model
 HOST-SUFFIX,flow.google,model
 HOST-SUFFIX,flow.google.com,model
+HOST-SUFFIX,g.ai,model
 HOST-SUFFIX,geller-pa.googleapis.com,model
 HOST-SUFFIX,gemini.gstatic.com,model
 HOST-SUFFIX,gemma.ai,model
@@ -168,6 +169,23 @@ HOST-SUFFIX,h2o.ai,model
 HOST-SUFFIX,hf.co,model
 HOST-SUFFIX,hf.space,model
 HOST-SUFFIX,huggingface.co,model
+
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,model
+HOST,maas-api.cn-huabei-1.xf-yun.com,model
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,model
+HOST,maas-token-api-lac.xf-yun.com,model
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,model
+HOST,maas.xfyun.cn,model
+HOST,spark-api-open.xf-yun.com,model
+HOST,spark-api.xf-yun.com,model
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,model
+HOST,xingchen-api.xf-yun.com,model
+HOST,xinghuo.xfyun.cn,model
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,model
+HOST,sso.xfyun.cn,model
 
 # LMArena / Core
 HOST-SUFFIX,lmarena.ai,model

@@ -315,6 +315,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,all
 HOST-SUFFIX,antigravity-unleash.goog,all
 HOST-SUFFIX,flow.google,all
 HOST-SUFFIX,flow.google.com,all
+HOST-SUFFIX,g.ai,all
 HOST-SUFFIX,geller-pa.googleapis.com,all
 HOST-SUFFIX,gemini.gstatic.com,all
 HOST-SUFFIX,gemma.ai,all
@@ -354,6 +355,23 @@ HOST-SUFFIX,huggingface.co,all
 
 # Ideogram / Core
 HOST-SUFFIX,ideogram.ai,all
+
+# iFLYTEK AI / Core
+HOST,agent.xfyun.cn,all
+HOST,maas-api.cn-huabei-1.xf-yun.com,all
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,all
+HOST,maas-token-api-lac.xf-yun.com,all
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,all
+HOST,maas.xfyun.cn,all
+HOST,spark-api-open.xf-yun.com,all
+HOST,spark-api.xf-yun.com,all
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,all
+HOST,xingchen-api.xf-yun.com,all
+HOST,xinghuo.xfyun.cn,all
+
+# iFLYTEK AI / Authentication
+HOST,console.xfyun.cn,all
+HOST,sso.xfyun.cn,all
 
 # Inflection / Pi / Core
 HOST-SUFFIX,inflection.ai,all
