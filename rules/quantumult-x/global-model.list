@@ -2,6 +2,13 @@
 # Aggregated global model AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# 302.AI / Core
+HOST-SUFFIX,302.ai,global-model
+
+# AIHubMix / Core
+HOST,api.inferera.com,global-model
+HOST-SUFFIX,aihubmix.com,global-model
+
 # Anthropic / Core
 HOST-SUFFIX,anthropic.com,global-model
 HOST-SUFFIX,anthropic.com.cn,global-model
@@ -34,6 +41,7 @@ HOST,anthropic.com.cdn.cloudflare.net,global-model
 HOST,browser-intake-us5-datadoghq.com,global-model
 HOST,cdn.growthbook.io,global-model
 HOST,cdn.usefathom.com,global-model
+HOST,http-intake.logs.us5.datadoghq.com,global-model
 HOST,servd-anthropic-website.b-cdn.net,global-model
 HOST,storage.googleapis.com,global-model
 HOST-SUFFIX,ant.dev,global-model
@@ -54,6 +62,9 @@ HOST-SUFFIX,statsigapi.net,global-model
 HOST-KEYWORD,datadog,global-model
 HOST-KEYWORD,sentry,global-model
 HOST-KEYWORD,sift,global-model
+
+# AnythingLLM / Core
+HOST-SUFFIX,anythingllm.com,global-model
 
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,global-model
@@ -149,6 +160,7 @@ HOST-SUFFIX,hf.space,global-model
 HOST-SUFFIX,huggingface.co,global-model
 
 # LMArena / Core
+HOST-SUFFIX,arena.ai,global-model
 HOST-SUFFIX,lmarena.ai,global-model
 
 # LM Studio / Core
@@ -175,6 +187,10 @@ HOST-SUFFIX,mistral.ai,global-model
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global-model
 
+# NVIDIA NIM / Core
+HOST,build.nvidia.com,global-model
+HOST,integrate.api.nvidia.com,global-model
+
 # Ollama / Core
 HOST-SUFFIX,ollama.com,global-model
 
@@ -200,33 +216,38 @@ IP-CIDR,64.23.132.171/32,global-model,no-resolve
 IP6-CIDR,2604:f20::/32,global-model,no-resolve
 IP-ASN,401518,global-model,no-resolve
 
-# OpenAI / Third-Party
-HOST,browser-intake-datadoghq.com,global-model
+# OpenAI / Authentication
+HOST,cdn.workos.com,global-model
+HOST,challenges.cloudflare.com,global-model
+HOST,client-api.arkoselabs.com,global-model
+HOST,forwarder.workos.com,global-model
+HOST,frontend-apps-multi-region.workos.com,global-model
+HOST,images.workoscdn.com,global-model
 HOST,openai-api.arkoselabs.com,global-model
+HOST,setup.workos.com,global-model
+HOST,workos.imgix.net,global-model
+
+# OpenAI / Third-Party
+HOST,api.statsig.com,global-model
+HOST,browser-intake-datadoghq.com,global-model
+HOST,js.stripe.com,global-model
+HOST,o207216.ingest.sentry.io,global-model
+HOST,o207216.ingest.us.sentry.io,global-model
+HOST,o33249.ingest.sentry.io,global-model
+HOST,o33249.ingest.us.sentry.io,global-model
 HOST,openaiassets.blob.core.windows.net,global-model
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,global-model
 HOST,openaicomproductionae4b.blob.core.windows.net,global-model
 HOST,production-openaicom-storage.azureedge.net,global-model
-HOST,static.cloudflareinsights.com,global-model
-HOST-SUFFIX,algolia.net,global-model
-HOST-SUFFIX,api.statsig.com,global-model
-HOST-SUFFIX,auth0.com,global-model
+HOST,rum.browser-intake-datadoghq.com,global-model
 HOST-SUFFIX,chatgpt.site,global-model
-HOST-SUFFIX,client-api.arkoselabs.com,global-model
-HOST-SUFFIX,events.statsigapi.net,global-model
-HOST-SUFFIX,featuregates.org,global-model
 HOST-SUFFIX,host.livekit.cloud,global-model
-HOST-SUFFIX,identrust.com,global-model
-HOST-SUFFIX,launchdarkly.com,global-model
 HOST-SUFFIX,oaistatsig.com,global-model
-HOST-SUFFIX,observeit.net,global-model
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,global-model
 HOST-SUFFIX,openai.org,global-model
 HOST-SUFFIX,openaifoundation.org,global-model
 HOST-SUFFIX,openaimerge.com,global-model
 HOST-SUFFIX,searchgpt.com,global-model
-HOST-SUFFIX,segment.io,global-model
-HOST-SUFFIX,stripe.com,global-model
 HOST-SUFFIX,turn.livekit.cloud,global-model
 
 # OpenRouter / Core
@@ -239,3 +260,9 @@ HOST-SUFFIX,replicate.delivery,global-model
 # Together AI / Core
 HOST-SUFFIX,together.ai,global-model
 HOST-SUFFIX,together.xyz,global-model
+
+# Vercel AI Gateway / Core
+HOST,ai-gateway.vercel.sh,global-model
+
+# Voyage AI / Core
+HOST-SUFFIX,voyageai.com,global-model

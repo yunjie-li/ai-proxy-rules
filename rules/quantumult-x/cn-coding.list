@@ -4,13 +4,20 @@
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,cn-coding
+HOST,dashscope-intl.aliyuncs.com,cn-coding
 HOST,dashscope.aliyuncs.com,cn-coding
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,cn-coding
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,cn-coding
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,cn-coding
+HOST,token-plan.maas.qianwenaiapi.com,cn-coding
+HOST,token-plan.maas.qwencloudapi.com,cn-coding
 HOST-SUFFIX,qianwen.aliyun.com,cn-coding
 HOST-SUFFIX,qianwen.com,cn-coding
+HOST-SUFFIX,qianwenai.com,cn-coding
 HOST-SUFFIX,qoder.cn,cn-coding
 HOST-SUFFIX,qoder.com.cn,cn-coding
 HOST-SUFFIX,qwen.ai,cn-coding
+HOST-SUFFIX,qwen.com,cn-coding
 HOST-SUFFIX,qwenlm.ai,cn-coding
 HOST-SUFFIX,tongyi.aliyun.com,cn-coding
 HOST-SUFFIX,tongyi.com,cn-coding
@@ -38,6 +45,22 @@ HOST-SUFFIX,trae.com.cn,cn-coding
 HOST-SUFFIX,trae.guru,cn-coding
 HOST-SUFFIX,yoma.cn,cn-coding
 
+# ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze.email,cn-coding
+HOST-SUFFIX,coze.site,cn-coding
+HOST-SUFFIX,cozetest.cn,cn-coding
+HOST-SUFFIX,cozetest2.cn,cn-coding
+HOST-SUFFIX,cozetest3.cn,cn-coding
+
+# CodeBuddy / WorkBuddy / Core
+HOST-SUFFIX,codebuddy.ai,cn-coding
+HOST-SUFFIX,codebuddy.cn,cn-coding
+HOST-SUFFIX,workbuddy.ai,cn-coding
+HOST-SUFFIX,workbuddy.cn,cn-coding
+
+# CodeBuddy / WorkBuddy / Discovered
+HOST-SUFFIX,workbuddy.host,cn-coding
+
 # iFLYTEK AI / Core
 HOST,agent.xfyun.cn,cn-coding
 HOST,maas-api.cn-huabei-1.xf-yun.com,cn-coding
@@ -54,3 +77,17 @@ HOST,xinghuo.xfyun.cn,cn-coding
 # iFLYTEK AI / Authentication
 HOST,console.xfyun.cn,cn-coding
 HOST,sso.xfyun.cn,cn-coding
+
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,cn-coding
+HOST-SUFFIX,longcat.chat,cn-coding
+HOST-SUFFIX,longcat.com,cn-coding
+
+# Baidu Miaoda / Core
+HOST-SUFFIX,miaoda.cn,cn-coding
+
+# Moonshot AI / Core
+HOST-SUFFIX,kimi.ai,cn-coding
+HOST-SUFFIX,kimi.com,cn-coding
+HOST-SUFFIX,moonshot.ai,cn-coding
+HOST-SUFFIX,moonshot.cn,cn-coding

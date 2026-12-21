@@ -5,13 +5,20 @@
 payload:
   # Alibaba AI / Core
   - DOMAIN,bailian.console.aliyun.com
+  - DOMAIN,dashscope-intl.aliyuncs.com
   - DOMAIN,dashscope.aliyuncs.com
   - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
+  - DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+  - DOMAIN,token-plan.maas.qianwenaiapi.com
+  - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
   - DOMAIN-SUFFIX,qianwen.com
+  - DOMAIN-SUFFIX,qianwenai.com
   - DOMAIN-SUFFIX,qoder.cn
   - DOMAIN-SUFFIX,qoder.com.cn
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
@@ -39,6 +46,22 @@ payload:
   - DOMAIN-SUFFIX,trae.guru
   - DOMAIN-SUFFIX,yoma.cn
 
+  # ByteDance AI (China) / Discovered
+  - DOMAIN-SUFFIX,coze.email
+  - DOMAIN-SUFFIX,coze.site
+  - DOMAIN-SUFFIX,cozetest.cn
+  - DOMAIN-SUFFIX,cozetest2.cn
+  - DOMAIN-SUFFIX,cozetest3.cn
+
+  # CodeBuddy / WorkBuddy / Core
+  - DOMAIN-SUFFIX,codebuddy.ai
+  - DOMAIN-SUFFIX,codebuddy.cn
+  - DOMAIN-SUFFIX,workbuddy.ai
+  - DOMAIN-SUFFIX,workbuddy.cn
+
+  # CodeBuddy / WorkBuddy / Discovered
+  - DOMAIN-SUFFIX,workbuddy.host
+
   # iFLYTEK AI / Core
   - DOMAIN,agent.xfyun.cn
   - DOMAIN,maas-api.cn-huabei-1.xf-yun.com
@@ -55,3 +78,17 @@ payload:
   # iFLYTEK AI / Authentication
   - DOMAIN,console.xfyun.cn
   - DOMAIN,sso.xfyun.cn
+
+  # LongCat / Core
+  - DOMAIN-SUFFIX,longcat.ai
+  - DOMAIN-SUFFIX,longcat.chat
+  - DOMAIN-SUFFIX,longcat.com
+
+  # Baidu Miaoda / Core
+  - DOMAIN-SUFFIX,miaoda.cn
+
+  # Moonshot AI / Core
+  - DOMAIN-SUFFIX,kimi.ai
+  - DOMAIN-SUFFIX,kimi.com
+  - DOMAIN-SUFFIX,moonshot.ai
+  - DOMAIN-SUFFIX,moonshot.cn

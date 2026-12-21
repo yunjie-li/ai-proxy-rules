@@ -2,6 +2,13 @@
 # Aggregated global model AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# 302.AI / Core
+DOMAIN-SUFFIX,302.ai
+
+# AIHubMix / Core
+DOMAIN,api.inferera.com
+DOMAIN-SUFFIX,aihubmix.com
+
 # Anthropic / Core
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.com.cn
@@ -39,6 +46,7 @@ DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,ant.dev
@@ -59,6 +67,9 @@ DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sentry
 DOMAIN-KEYWORD,sift
+
+# AnythingLLM / Core
+DOMAIN-SUFFIX,anythingllm.com
 
 # Cerebras / Core
 DOMAIN-SUFFIX,cerebras.ai
@@ -157,6 +168,7 @@ DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,huggingface.co
 
 # LMArena / Core
+DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,lmarena.ai
 
 # LM Studio / Core
@@ -182,6 +194,10 @@ DOMAIN-SUFFIX,mistral.ai
 
 # Novita AI / Core
 DOMAIN-SUFFIX,novita.ai
+
+# NVIDIA NIM / Core
+DOMAIN,build.nvidia.com
+DOMAIN,integrate.api.nvidia.com
 
 # Ollama / Core
 DOMAIN-SUFFIX,ollama.com
@@ -214,33 +230,38 @@ IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-ASN,401518,no-resolve
 
-# OpenAI / Third-Party
-DOMAIN,browser-intake-datadoghq.com
+# OpenAI / Authentication
+DOMAIN,cdn.workos.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN,client-api.arkoselabs.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
 DOMAIN,openai-api.arkoselabs.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
+
+# OpenAI / Third-Party
+DOMAIN,api.statsig.com
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,js.stripe.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
-DOMAIN,static.cloudflareinsights.com
-DOMAIN-SUFFIX,algolia.net
-DOMAIN-SUFFIX,api.statsig.com
-DOMAIN-SUFFIX,auth0.com
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN-SUFFIX,chatgpt.site
-DOMAIN-SUFFIX,client-api.arkoselabs.com
-DOMAIN-SUFFIX,events.statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,host.livekit.cloud
-DOMAIN-SUFFIX,identrust.com
-DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,oaistatsig.com
-DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 
 # OpenRouter / Core
@@ -253,3 +274,9 @@ DOMAIN-SUFFIX,replicate.delivery
 # Together AI / Core
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
+
+# Vercel AI Gateway / Core
+DOMAIN,ai-gateway.vercel.sh
+
+# Voyage AI / Core
+DOMAIN-SUFFIX,voyageai.com

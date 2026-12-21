@@ -4,17 +4,24 @@
     {
       "domain": [
         "bailian.console.aliyun.com",
+        "dashscope-intl.aliyuncs.com",
         "dashscope.aliyuncs.com",
-        "qodercn-jb.oss-cn-hangzhou.aliyuncs.com"
+        "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+        "token-plan.ap-southeast-1.maas.aliyuncs.com",
+        "token-plan.cn-beijing.maas.aliyuncs.com",
+        "token-plan.maas.qianwenaiapi.com",
+        "token-plan.maas.qwencloudapi.com"
       ]
     },
     {
       "domain_suffix": [
         "qianwen.aliyun.com",
         "qianwen.com",
+        "qianwenai.com",
         "qoder.cn",
         "qoder.com.cn",
         "qwen.ai",
+        "qwen.com",
         "qwenlm.ai",
         "tongyi.aliyun.com",
         "tongyi.com"

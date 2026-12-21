@@ -4,20 +4,31 @@
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,cn
+HOST,dashscope-intl.aliyuncs.com,cn
 HOST,dashscope.aliyuncs.com,cn
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,cn
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,cn
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,cn
+HOST,token-plan.maas.qianwenaiapi.com,cn
+HOST,token-plan.maas.qwencloudapi.com,cn
 HOST-SUFFIX,qianwen.aliyun.com,cn
 HOST-SUFFIX,qianwen.com,cn
+HOST-SUFFIX,qianwenai.com,cn
 HOST-SUFFIX,qoder.cn,cn
 HOST-SUFFIX,qoder.com.cn,cn
 HOST-SUFFIX,qwen.ai,cn
+HOST-SUFFIX,qwen.com,cn
 HOST-SUFFIX,qwenlm.ai,cn
 HOST-SUFFIX,tongyi.aliyun.com,cn
 HOST-SUFFIX,tongyi.com,cn
 
+# Baichuan AI / Core
+HOST-SUFFIX,baichuan-ai.com,cn
+
 # Baidu AI / Core
 HOST,ernie.baidu.com,cn
 HOST,qianfan.baidubce.com,cn
+HOST,wenxin.baidu.com,cn
 HOST,yiyan.baidu.com,cn
 
 # ByteDance AI (China) / Core
@@ -43,9 +54,28 @@ HOST-SUFFIX,trae.com.cn,cn
 HOST-SUFFIX,trae.guru,cn
 HOST-SUFFIX,yoma.cn,cn
 
+# ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze.email,cn
+HOST-SUFFIX,coze.site,cn
+HOST-SUFFIX,cozetest.cn,cn
+HOST-SUFFIX,cozetest2.cn,cn
+HOST-SUFFIX,cozetest3.cn,cn
+
+# CodeBuddy / WorkBuddy / Core
+HOST-SUFFIX,codebuddy.ai,cn
+HOST-SUFFIX,codebuddy.cn,cn
+HOST-SUFFIX,workbuddy.ai,cn
+HOST-SUFFIX,workbuddy.cn,cn
+
+# CodeBuddy / WorkBuddy / Discovered
+HOST-SUFFIX,workbuddy.host,cn
+
 # DeepSeek / Core
 HOST-SUFFIX,deepseek.com,cn
 HOST-SUFFIX,deepseeksvc.com,cn
+
+# Huawei Cloud MaaS / Core
+HOST,api.modelarts-maas.com,cn
 
 # iFLYTEK AI / Core
 HOST,agent.xfyun.cn,cn
@@ -64,17 +94,47 @@ HOST,xinghuo.xfyun.cn,cn
 HOST,console.xfyun.cn,cn
 HOST,sso.xfyun.cn,cn
 
+# Kling AI / Core
+HOST-SUFFIX,kechuangai.com,cn
+HOST-SUFFIX,kling-ai.com,cn
+HOST-SUFFIX,kling.ai,cn
+HOST-SUFFIX,klingai.com,cn
+
+# LiblibAI / LibTV / Core
+HOST-SUFFIX,liblib.art,cn
+HOST-SUFFIX,liblib.tv,cn
+HOST-SUFFIX,libtv.com,cn
+
+# LiblibAI / LibTV / Resources
+HOST,liblibai-online.liblib.cloud,cn
+HOST,liblibai-web-static.liblib.cloud,cn
+
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,cn
+HOST-SUFFIX,longcat.chat,cn
+HOST-SUFFIX,longcat.com,cn
+
+# Metaso / Core
+HOST-SUFFIX,metaso.cn,cn
+
+# Baidu Miaoda / Core
+HOST-SUFFIX,miaoda.cn,cn
+
 # MiniMax / Core
-HOST,api.minimax.io,cn
-HOST,api.minimaxi.com,cn
+HOST,filecdn.minimax.chat,cn
 HOST-SUFFIX,hailuoai.com,cn
+HOST-SUFFIX,minimax.cn,cn
+HOST-SUFFIX,minimax.io,cn
+HOST-SUFFIX,minimaxi.com,cn
 HOST-SUFFIX,xingyeai.com,cn
 
 # ModelScope / Core
+HOST,api-inference.modelscope.ai,cn
 HOST-SUFFIX,modelscope.cn,cn
 HOST-SUFFIX,modelscope.com,cn
 
 # Moonshot AI / Core
+HOST-SUFFIX,kimi.ai,cn
 HOST-SUFFIX,kimi.com,cn
 HOST-SUFFIX,moonshot.ai,cn
 HOST-SUFFIX,moonshot.cn,cn
@@ -82,6 +142,13 @@ HOST-SUFFIX,moonshot.cn,cn
 # PPIO / Core
 HOST-SUFFIX,ppio.cn,cn
 HOST-SUFFIX,ppio.com,cn
+
+# RWKV / Core
+HOST-SUFFIX,rwkv.cn,cn
+HOST-SUFFIX,rwkv.com,cn
+
+# SenseNova / Core
+HOST-SUFFIX,sensenova.cn,cn
 
 # SiliconFlow / Core
 HOST-SUFFIX,siliconflow.cn,cn
@@ -91,9 +158,15 @@ HOST-SUFFIX,siliconflow.com,cn
 HOST-SUFFIX,stepfun.ai,cn
 HOST-SUFFIX,stepfun.com,cn
 
+# Tabbit / Core
+HOST-SUFFIX,tabbit.ai,cn
+HOST-SUFFIX,tabbit.com,cn
+
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,cn
 HOST,hunyuan.tencentcloudapi.com,cn
+HOST,tokenhub-intl.tencentmaas.com,cn
+HOST,tokenhub.tencentmaas.com,cn
 HOST-SUFFIX,hunyuan.tencent.com,cn
 HOST-SUFFIX,yuanbao.tencent.com,cn
 HOST-SUFFIX,yuanqi.tencent.com,cn
@@ -101,6 +174,9 @@ HOST-SUFFIX,yuanqi.tencent.com,cn
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,cn
 HOST-SUFFIX,doubao.com,cn
+
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,cn
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,cn
@@ -125,3 +201,69 @@ HOST-SUFFIX,chatglm.cn,cn
 HOST-SUFFIX,z.ai,cn
 HOST-SUFFIX,zhipuai.cn,cn
 HOST-SUFFIX,zhipucn.com,cn
+
+# Discovered (cn) / AI services
+HOST,ai.zhaomi.cn,cn
+HOST,cueme-api.quark.cn,cn
+HOST-SUFFIX,ai-indeed.com,cn
+HOST-SUFFIX,antafu.com,cn
+HOST-SUFFIX,antaq.com,cn
+HOST-SUFFIX,aorizon.cn,cn
+HOST-SUFFIX,api-building.fun,cn
+HOST-SUFFIX,appmiaoda.com,cn
+HOST-SUFFIX,askdiandian.com,cn
+HOST-SUFFIX,building.fun,cn
+HOST-SUFFIX,butterfly-static.cn,cn
+HOST-SUFFIX,butterflyai.cn,cn
+HOST-SUFFIX,chatterfly.cn,cn
+HOST-SUFFIX,chatterflycdn.com,cn
+HOST-SUFFIX,clawhub-mirror.com,cn
+HOST-SUFFIX,coze-dns-01.com,cn
+HOST-SUFFIX,cueme.cn,cn
+HOST-SUFFIX,dbbuilding.fun,cn
+HOST-SUFFIX,diandianlife.top,cn
+HOST-SUFFIX,doubaoapps.com,cn
+HOST-SUFFIX,doubaocdn.com,cn
+HOST-SUFFIX,dui.ai,cn
+HOST-SUFFIX,duiopen.com,cn
+HOST-SUFFIX,dumate.cn,cn
+HOST-SUFFIX,favonis.cloud,cn
+HOST-SUFFIX,favonis.com,cn
+HOST-SUFFIX,favonis.space,cn
+HOST-SUFFIX,faxingbao.com,cn
+HOST-SUFFIX,happyhorse.cn,cn
+HOST-SUFFIX,happyshrimp.cn,cn
+HOST-SUFFIX,hi-butterfly.cn,cn
+HOST-SUFFIX,hivoice.cn,cn
+HOST-SUFFIX,instreet.com,cn
+HOST-SUFFIX,kakaxing.com,cn
+HOST-SUFFIX,linka2a.net,cn
+HOST-SUFFIX,maoxiangai.com,cn
+HOST-SUFFIX,mcpworld.com,cn
+HOST-SUFFIX,meta.law,cn
+HOST-SUFFIX,miaoyanai.com,cn
+HOST-SUFFIX,myparallelstory.com,cn
+HOST-SUFFIX,n.cn,cn
+HOST-SUFFIX,namiso.com,cn
+HOST-SUFFIX,nia-teams.com,cn
+HOST-SUFFIX,obriccloud.com,cn
+HOST-SUFFIX,obricclouddw.com,cn
+HOST-SUFFIX,oceancloudapi.com,cn
+HOST-SUFFIX,picpic-ai.cn,cn
+HOST-SUFFIX,pixeldance.com,cn
+HOST-SUFFIX,safeskill.cn,cn
+HOST-SUFFIX,senseaudio.cn,cn
+HOST-SUFFIX,senseavatar.com,cn
+HOST-SUFFIX,sensecore.cn,cn
+HOST-SUFFIX,sensefoundry.cn,cn
+HOST-SUFFIX,shunjing.xin,cn
+HOST-SUFFIX,skillhub.cn,cn
+HOST-SUFFIX,sleeplesshorizon.cn,cn
+HOST-SUFFIX,tapnow.top,cn
+HOST-SUFFIX,tiangong.cn,cn
+HOST-SUFFIX,unisound.com,cn
+HOST-SUFFIX,xiaohuanxiong.com,cn
+HOST-SUFFIX,xiezuocat.com,cn
+HOST-SUFFIX,yunzhisheng.cn,cn
+HOST-SUFFIX,yzsgo.com,cn
+HOST-SUFFIX,zhiexa.com,cn

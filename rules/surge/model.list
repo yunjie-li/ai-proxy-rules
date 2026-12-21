@@ -2,15 +2,29 @@
 # Aggregated model AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# 302.AI / Core
+DOMAIN-SUFFIX,302.ai
+
+# AIHubMix / Core
+DOMAIN,api.inferera.com
+DOMAIN-SUFFIX,aihubmix.com
+
 # Alibaba AI / Core
 DOMAIN,bailian.console.aliyun.com
+DOMAIN,dashscope-intl.aliyuncs.com
 DOMAIN,dashscope.aliyuncs.com
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
+DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+DOMAIN,token-plan.maas.qianwenaiapi.com
+DOMAIN,token-plan.maas.qwencloudapi.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,qianwenai.com
 DOMAIN-SUFFIX,qoder.cn
 DOMAIN-SUFFIX,qoder.com.cn
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
@@ -52,6 +66,7 @@ DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,ant.dev
@@ -73,9 +88,16 @@ DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sentry
 DOMAIN-KEYWORD,sift
 
+# AnythingLLM / Core
+DOMAIN-SUFFIX,anythingllm.com
+
+# Baichuan AI / Core
+DOMAIN-SUFFIX,baichuan-ai.com
+
 # Baidu AI / Core
 DOMAIN,ernie.baidu.com
 DOMAIN,qianfan.baidubce.com
+DOMAIN,wenxin.baidu.com
 DOMAIN,yiyan.baidu.com
 
 # Cerebras / Core
@@ -173,6 +195,9 @@ DOMAIN-SUFFIX,groq.com
 # H2O.ai / Core
 DOMAIN-SUFFIX,h2o.ai
 
+# Huawei Cloud MaaS / Core
+DOMAIN,api.modelarts-maas.com
+
 # Hugging Face / Core
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hf.space
@@ -196,10 +221,16 @@ DOMAIN,console.xfyun.cn
 DOMAIN,sso.xfyun.cn
 
 # LMArena / Core
+DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,lmarena.ai
 
 # LM Studio / Core
 DOMAIN-SUFFIX,lmstudio.ai
+
+# LongCat / Core
+DOMAIN-SUFFIX,longcat.ai
+DOMAIN-SUFFIX,longcat.chat
+DOMAIN-SUFFIX,longcat.com
 
 # Meta AI / Core
 DOMAIN,ai.developer.meta.com
@@ -217,25 +248,33 @@ DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,vibes.ai
 
 # MiniMax / Core
-DOMAIN,api.minimax.io
-DOMAIN,api.minimaxi.com
+DOMAIN,filecdn.minimax.chat
 DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.cn
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
 
 # Mistral AI / Core
 DOMAIN-SUFFIX,mistral.ai
 
 # ModelScope / Core
+DOMAIN,api-inference.modelscope.ai
 DOMAIN-SUFFIX,modelscope.cn
 DOMAIN-SUFFIX,modelscope.com
 
 # Moonshot AI / Core
+DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,moonshot.cn
 
 # Novita AI / Core
 DOMAIN-SUFFIX,novita.ai
+
+# NVIDIA NIM / Core
+DOMAIN,build.nvidia.com
+DOMAIN,integrate.api.nvidia.com
 
 # Ollama / Core
 DOMAIN-SUFFIX,ollama.com
@@ -268,33 +307,38 @@ IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-ASN,401518,no-resolve
 
-# OpenAI / Third-Party
-DOMAIN,browser-intake-datadoghq.com
+# OpenAI / Authentication
+DOMAIN,cdn.workos.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN,client-api.arkoselabs.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
 DOMAIN,openai-api.arkoselabs.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
+
+# OpenAI / Third-Party
+DOMAIN,api.statsig.com
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,js.stripe.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
-DOMAIN,static.cloudflareinsights.com
-DOMAIN-SUFFIX,algolia.net
-DOMAIN-SUFFIX,api.statsig.com
-DOMAIN-SUFFIX,auth0.com
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN-SUFFIX,chatgpt.site
-DOMAIN-SUFFIX,client-api.arkoselabs.com
-DOMAIN-SUFFIX,events.statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,host.livekit.cloud
-DOMAIN-SUFFIX,identrust.com
-DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,oaistatsig.com
-DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 
 # OpenRouter / Core
@@ -308,6 +352,13 @@ DOMAIN-SUFFIX,ppio.com
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replicate.delivery
 
+# RWKV / Core
+DOMAIN-SUFFIX,rwkv.cn
+DOMAIN-SUFFIX,rwkv.com
+
+# SenseNova / Core
+DOMAIN-SUFFIX,sensenova.cn
+
 # SiliconFlow / Core
 DOMAIN-SUFFIX,siliconflow.cn
 DOMAIN-SUFFIX,siliconflow.com
@@ -319,6 +370,8 @@ DOMAIN-SUFFIX,stepfun.com
 # Tencent AI / Core
 DOMAIN,api.hunyuan.cloud.tencent.com
 DOMAIN,hunyuan.tencentcloudapi.com
+DOMAIN,tokenhub-intl.tencentmaas.com
+DOMAIN,tokenhub.tencentmaas.com
 DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com
@@ -327,9 +380,18 @@ DOMAIN-SUFFIX,yuanqi.tencent.com
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
 
+# Vercel AI Gateway / Core
+DOMAIN,ai-gateway.vercel.sh
+
 # Volcengine AI / Core
 DOMAIN,ark.cn-beijing.volces.com
 DOMAIN-SUFFIX,doubao.com
+
+# Volcengine AI / Discovered
+DOMAIN-SUFFIX,doubao-dev.com
+
+# Voyage AI / Core
+DOMAIN-SUFFIX,voyageai.com
 
 # Xiaomi AI / Core
 DOMAIN-SUFFIX,miaibox.com

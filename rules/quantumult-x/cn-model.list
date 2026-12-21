@@ -4,25 +4,39 @@
 
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,cn-model
+HOST,dashscope-intl.aliyuncs.com,cn-model
 HOST,dashscope.aliyuncs.com,cn-model
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,cn-model
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,cn-model
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,cn-model
+HOST,token-plan.maas.qianwenaiapi.com,cn-model
+HOST,token-plan.maas.qwencloudapi.com,cn-model
 HOST-SUFFIX,qianwen.aliyun.com,cn-model
 HOST-SUFFIX,qianwen.com,cn-model
+HOST-SUFFIX,qianwenai.com,cn-model
 HOST-SUFFIX,qoder.cn,cn-model
 HOST-SUFFIX,qoder.com.cn,cn-model
 HOST-SUFFIX,qwen.ai,cn-model
+HOST-SUFFIX,qwen.com,cn-model
 HOST-SUFFIX,qwenlm.ai,cn-model
 HOST-SUFFIX,tongyi.aliyun.com,cn-model
 HOST-SUFFIX,tongyi.com,cn-model
 
+# Baichuan AI / Core
+HOST-SUFFIX,baichuan-ai.com,cn-model
+
 # Baidu AI / Core
 HOST,ernie.baidu.com,cn-model
 HOST,qianfan.baidubce.com,cn-model
+HOST,wenxin.baidu.com,cn-model
 HOST,yiyan.baidu.com,cn-model
 
 # DeepSeek / Core
 HOST-SUFFIX,deepseek.com,cn-model
 HOST-SUFFIX,deepseeksvc.com,cn-model
+
+# Huawei Cloud MaaS / Core
+HOST,api.modelarts-maas.com,cn-model
 
 # iFLYTEK AI / Core
 HOST,agent.xfyun.cn,cn-model
@@ -41,17 +55,26 @@ HOST,xinghuo.xfyun.cn,cn-model
 HOST,console.xfyun.cn,cn-model
 HOST,sso.xfyun.cn,cn-model
 
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,cn-model
+HOST-SUFFIX,longcat.chat,cn-model
+HOST-SUFFIX,longcat.com,cn-model
+
 # MiniMax / Core
-HOST,api.minimax.io,cn-model
-HOST,api.minimaxi.com,cn-model
+HOST,filecdn.minimax.chat,cn-model
 HOST-SUFFIX,hailuoai.com,cn-model
+HOST-SUFFIX,minimax.cn,cn-model
+HOST-SUFFIX,minimax.io,cn-model
+HOST-SUFFIX,minimaxi.com,cn-model
 HOST-SUFFIX,xingyeai.com,cn-model
 
 # ModelScope / Core
+HOST,api-inference.modelscope.ai,cn-model
 HOST-SUFFIX,modelscope.cn,cn-model
 HOST-SUFFIX,modelscope.com,cn-model
 
 # Moonshot AI / Core
+HOST-SUFFIX,kimi.ai,cn-model
 HOST-SUFFIX,kimi.com,cn-model
 HOST-SUFFIX,moonshot.ai,cn-model
 HOST-SUFFIX,moonshot.cn,cn-model
@@ -59,6 +82,13 @@ HOST-SUFFIX,moonshot.cn,cn-model
 # PPIO / Core
 HOST-SUFFIX,ppio.cn,cn-model
 HOST-SUFFIX,ppio.com,cn-model
+
+# RWKV / Core
+HOST-SUFFIX,rwkv.cn,cn-model
+HOST-SUFFIX,rwkv.com,cn-model
+
+# SenseNova / Core
+HOST-SUFFIX,sensenova.cn,cn-model
 
 # SiliconFlow / Core
 HOST-SUFFIX,siliconflow.cn,cn-model
@@ -71,6 +101,8 @@ HOST-SUFFIX,stepfun.com,cn-model
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,cn-model
 HOST,hunyuan.tencentcloudapi.com,cn-model
+HOST,tokenhub-intl.tencentmaas.com,cn-model
+HOST,tokenhub.tencentmaas.com,cn-model
 HOST-SUFFIX,hunyuan.tencent.com,cn-model
 HOST-SUFFIX,yuanbao.tencent.com,cn-model
 HOST-SUFFIX,yuanqi.tencent.com,cn-model
@@ -78,6 +110,9 @@ HOST-SUFFIX,yuanqi.tencent.com,cn-model
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,cn-model
 HOST-SUFFIX,doubao.com,cn-model
+
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,cn-model
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,cn-model

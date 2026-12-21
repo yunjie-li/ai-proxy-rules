@@ -3,6 +3,7 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 domain_suffix_set:
+  - "kimi.ai"
   - "kimi.com"
   - "moonshot.ai"
   - "moonshot.cn"

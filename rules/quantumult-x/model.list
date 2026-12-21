@@ -2,15 +2,29 @@
 # Aggregated model AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# 302.AI / Core
+HOST-SUFFIX,302.ai,model
+
+# AIHubMix / Core
+HOST,api.inferera.com,model
+HOST-SUFFIX,aihubmix.com,model
+
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,model
+HOST,dashscope-intl.aliyuncs.com,model
 HOST,dashscope.aliyuncs.com,model
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,model
+HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,model
+HOST,token-plan.cn-beijing.maas.aliyuncs.com,model
+HOST,token-plan.maas.qianwenaiapi.com,model
+HOST,token-plan.maas.qwencloudapi.com,model
 HOST-SUFFIX,qianwen.aliyun.com,model
 HOST-SUFFIX,qianwen.com,model
+HOST-SUFFIX,qianwenai.com,model
 HOST-SUFFIX,qoder.cn,model
 HOST-SUFFIX,qoder.com.cn,model
 HOST-SUFFIX,qwen.ai,model
+HOST-SUFFIX,qwen.com,model
 HOST-SUFFIX,qwenlm.ai,model
 HOST-SUFFIX,tongyi.aliyun.com,model
 HOST-SUFFIX,tongyi.com,model
@@ -47,6 +61,7 @@ HOST,anthropic.com.cdn.cloudflare.net,model
 HOST,browser-intake-us5-datadoghq.com,model
 HOST,cdn.growthbook.io,model
 HOST,cdn.usefathom.com,model
+HOST,http-intake.logs.us5.datadoghq.com,model
 HOST,servd-anthropic-website.b-cdn.net,model
 HOST,storage.googleapis.com,model
 HOST-SUFFIX,ant.dev,model
@@ -68,9 +83,16 @@ HOST-KEYWORD,datadog,model
 HOST-KEYWORD,sentry,model
 HOST-KEYWORD,sift,model
 
+# AnythingLLM / Core
+HOST-SUFFIX,anythingllm.com,model
+
+# Baichuan AI / Core
+HOST-SUFFIX,baichuan-ai.com,model
+
 # Baidu AI / Core
 HOST,ernie.baidu.com,model
 HOST,qianfan.baidubce.com,model
+HOST,wenxin.baidu.com,model
 HOST,yiyan.baidu.com,model
 
 # Cerebras / Core
@@ -165,6 +187,9 @@ HOST-SUFFIX,groq.com,model
 # H2O.ai / Core
 HOST-SUFFIX,h2o.ai,model
 
+# Huawei Cloud MaaS / Core
+HOST,api.modelarts-maas.com,model
+
 # Hugging Face / Core
 HOST-SUFFIX,hf.co,model
 HOST-SUFFIX,hf.space,model
@@ -188,10 +213,16 @@ HOST,console.xfyun.cn,model
 HOST,sso.xfyun.cn,model
 
 # LMArena / Core
+HOST-SUFFIX,arena.ai,model
 HOST-SUFFIX,lmarena.ai,model
 
 # LM Studio / Core
 HOST-SUFFIX,lmstudio.ai,model
+
+# LongCat / Core
+HOST-SUFFIX,longcat.ai,model
+HOST-SUFFIX,longcat.chat,model
+HOST-SUFFIX,longcat.com,model
 
 # Meta AI / Core
 HOST,ai.developer.meta.com,model
@@ -209,25 +240,33 @@ HOST-SUFFIX,muse.ai,model
 HOST-SUFFIX,vibes.ai,model
 
 # MiniMax / Core
-HOST,api.minimax.io,model
-HOST,api.minimaxi.com,model
+HOST,filecdn.minimax.chat,model
 HOST-SUFFIX,hailuoai.com,model
+HOST-SUFFIX,minimax.cn,model
+HOST-SUFFIX,minimax.io,model
+HOST-SUFFIX,minimaxi.com,model
 HOST-SUFFIX,xingyeai.com,model
 
 # Mistral AI / Core
 HOST-SUFFIX,mistral.ai,model
 
 # ModelScope / Core
+HOST,api-inference.modelscope.ai,model
 HOST-SUFFIX,modelscope.cn,model
 HOST-SUFFIX,modelscope.com,model
 
 # Moonshot AI / Core
+HOST-SUFFIX,kimi.ai,model
 HOST-SUFFIX,kimi.com,model
 HOST-SUFFIX,moonshot.ai,model
 HOST-SUFFIX,moonshot.cn,model
 
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,model
+
+# NVIDIA NIM / Core
+HOST,build.nvidia.com,model
+HOST,integrate.api.nvidia.com,model
 
 # Ollama / Core
 HOST-SUFFIX,ollama.com,model
@@ -254,33 +293,38 @@ IP-CIDR,64.23.132.171/32,model,no-resolve
 IP6-CIDR,2604:f20::/32,model,no-resolve
 IP-ASN,401518,model,no-resolve
 
-# OpenAI / Third-Party
-HOST,browser-intake-datadoghq.com,model
+# OpenAI / Authentication
+HOST,cdn.workos.com,model
+HOST,challenges.cloudflare.com,model
+HOST,client-api.arkoselabs.com,model
+HOST,forwarder.workos.com,model
+HOST,frontend-apps-multi-region.workos.com,model
+HOST,images.workoscdn.com,model
 HOST,openai-api.arkoselabs.com,model
+HOST,setup.workos.com,model
+HOST,workos.imgix.net,model
+
+# OpenAI / Third-Party
+HOST,api.statsig.com,model
+HOST,browser-intake-datadoghq.com,model
+HOST,js.stripe.com,model
+HOST,o207216.ingest.sentry.io,model
+HOST,o207216.ingest.us.sentry.io,model
+HOST,o33249.ingest.sentry.io,model
+HOST,o33249.ingest.us.sentry.io,model
 HOST,openaiassets.blob.core.windows.net,model
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,model
 HOST,openaicomproductionae4b.blob.core.windows.net,model
 HOST,production-openaicom-storage.azureedge.net,model
-HOST,static.cloudflareinsights.com,model
-HOST-SUFFIX,algolia.net,model
-HOST-SUFFIX,api.statsig.com,model
-HOST-SUFFIX,auth0.com,model
+HOST,rum.browser-intake-datadoghq.com,model
 HOST-SUFFIX,chatgpt.site,model
-HOST-SUFFIX,client-api.arkoselabs.com,model
-HOST-SUFFIX,events.statsigapi.net,model
-HOST-SUFFIX,featuregates.org,model
 HOST-SUFFIX,host.livekit.cloud,model
-HOST-SUFFIX,identrust.com,model
-HOST-SUFFIX,launchdarkly.com,model
 HOST-SUFFIX,oaistatsig.com,model
-HOST-SUFFIX,observeit.net,model
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,model
 HOST-SUFFIX,openai.org,model
 HOST-SUFFIX,openaifoundation.org,model
 HOST-SUFFIX,openaimerge.com,model
 HOST-SUFFIX,searchgpt.com,model
-HOST-SUFFIX,segment.io,model
-HOST-SUFFIX,stripe.com,model
 HOST-SUFFIX,turn.livekit.cloud,model
 
 # OpenRouter / Core
@@ -294,6 +338,13 @@ HOST-SUFFIX,ppio.com,model
 HOST-SUFFIX,replicate.com,model
 HOST-SUFFIX,replicate.delivery,model
 
+# RWKV / Core
+HOST-SUFFIX,rwkv.cn,model
+HOST-SUFFIX,rwkv.com,model
+
+# SenseNova / Core
+HOST-SUFFIX,sensenova.cn,model
+
 # SiliconFlow / Core
 HOST-SUFFIX,siliconflow.cn,model
 HOST-SUFFIX,siliconflow.com,model
@@ -305,6 +356,8 @@ HOST-SUFFIX,stepfun.com,model
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,model
 HOST,hunyuan.tencentcloudapi.com,model
+HOST,tokenhub-intl.tencentmaas.com,model
+HOST,tokenhub.tencentmaas.com,model
 HOST-SUFFIX,hunyuan.tencent.com,model
 HOST-SUFFIX,yuanbao.tencent.com,model
 HOST-SUFFIX,yuanqi.tencent.com,model
@@ -313,9 +366,18 @@ HOST-SUFFIX,yuanqi.tencent.com,model
 HOST-SUFFIX,together.ai,model
 HOST-SUFFIX,together.xyz,model
 
+# Vercel AI Gateway / Core
+HOST,ai-gateway.vercel.sh,model
+
 # Volcengine AI / Core
 HOST,ark.cn-beijing.volces.com,model
 HOST-SUFFIX,doubao.com,model
+
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,model
+
+# Voyage AI / Core
+HOST-SUFFIX,voyageai.com,model
 
 # Xiaomi AI / Core
 HOST-SUFFIX,miaibox.com,model

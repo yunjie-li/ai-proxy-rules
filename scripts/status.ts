@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-import { createHash } from "node:crypto";
-import { readdir, readFile, stat, writeFile } from "node:fs/promises";
+import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Command } from "commander";
 import { parse } from "yaml";
 import { countRulesFromText } from "./checks/guard.js";
+import { cacheAgeDays, FetchCache, STALE_CACHE_DAYS } from "./sync/cache.js";
+import { readDiscovery, type Discovery } from "./sync/discovery.js";
 
 interface StatusOptions {
   sources: string;
@@ -32,7 +33,6 @@ interface SourceEntry {
   name: string;
   url?: string;
   lastFetched?: string;
-  ageDays?: number;
   staleFlag: boolean;
 }
 
@@ -48,6 +48,7 @@ interface Row {
 
 async function run(options: StatusOptions): Promise<void> {
   const rows: Row[] = [];
+  const cache = new FetchCache(options.cache);
 
   const entries = await readdir(options.sources, { withFileTypes: true });
   const sourceFiles = entries
@@ -84,11 +85,10 @@ async function run(options: StatusOptions): Promise<void> {
         : undefined;
       const entry: SourceEntry = { name: source.name ?? "?", url: source.url, staleFlag: false };
       if (cacheKey) {
-        const stats = await statCacheFile(options.cache, cacheKey);
-        if (stats) {
-          entry.lastFetched = stats.mtime.toISOString().slice(0, 10);
-          entry.ageDays = Math.floor((Date.now() - stats.mtime.getTime()) / 86_400_000);
-          entry.staleFlag = entry.ageDays > 30;
+        const fetchedAt = await cache.lastFetched(cacheKey);
+        if (fetchedAt) {
+          entry.lastFetched = fetchedAt.slice(0, 10);
+          entry.staleFlag = cacheAgeDays(fetchedAt) > STALE_CACHE_DAYS;
         }
       }
       sourceEntries.push(entry);
@@ -97,28 +97,23 @@ async function run(options: StatusOptions): Promise<void> {
     rows.push({ id, name, scope, categories, aliases, rules, sources: sourceEntries });
   }
 
-  await writeFile(options.output, renderMarkdown(rows), "utf8");
+  const discovery = await readDiscovery(options.providers);
+  await writeFile(options.output, renderMarkdown(rows, discovery), "utf8");
   console.log(`[status] wrote ${options.output} (${rows.length} providers)`);
 }
 
-async function statCacheFile(cacheDir: string, key: string): Promise<{ mtime: Date } | null> {
-  const hash = createHash("sha256").update(key).digest("hex").slice(0, 16);
-  const file = path.join(cacheDir, `${hash}.txt`);
-  try {
-    const stats = await stat(file);
-    return { mtime: stats.mtime };
-  } catch {
-    return null;
-  }
-}
-
-function renderMarkdown(rows: Row[]): string {
+function renderMarkdown(rows: Row[], discovery?: Discovery): string {
   const totalRules = rows.reduce((sum, row) => sum + row.rules, 0);
   const lines: string[] = [];
   lines.push("# STATUS");
   lines.push("");
   lines.push(`Last generated: ${new Date().toISOString().slice(0, 10)}`);
-  lines.push(`Providers: ${rows.length} · Total rules: ${totalRules}`);
+  lines.push(`Providers: ${rows.length} · Provider rules: ${totalRules}`);
+  if (discovery) {
+    const { global, cn } = discovery;
+    lines.push("");
+    lines.push(`[Additional auto-discovered rules](data/providers/_discovery.json): ${global.entries.length} global · ${cn.entries.length} cn`);
+  }
   lines.push("");
   lines.push("| Provider | ID | Scope | Categories | Aliases | Rules | Sources |");
   lines.push("|---|---|---|---|---|---:|---|");
@@ -132,6 +127,8 @@ function renderMarkdown(rows: Row[]): string {
             const parts: string[] = [source.name];
             if (source.lastFetched) {
               parts.push(`fetched ${source.lastFetched}`);
+            } else if (source.url) {
+              parts.push("fetch date unknown");
             }
             if (source.staleFlag) {
               parts.push("⚠️ stale");

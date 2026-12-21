@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "kimi.ai",
         "kimi.com",
         "moonshot.ai",
         "moonshot.cn"

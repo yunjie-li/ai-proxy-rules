@@ -4,9 +4,9 @@
 
 ## 新增或修改 Provider
 
-主要维护入口是 `data/sources/<provider>.yaml`。`<provider>` 使用小写 + 连字符，并和文件名保持一致。
+修改 `data/sources/<provider>.yaml`，不要直接编辑生成的 `data/providers/` 和 `rules/`。`provider` 与文件名（不含扩展名）一致，使用小写字母、数字和连字符。
 
-最小示例：
+配置示例：
 
 ```yaml
 provider: foo-ai
@@ -22,22 +22,13 @@ groups:
         - Foo
 ```
 
-`processName` 使用精确匹配。桌面应用在不同平台上的进程名可能不同，请只添加已确认的名称，并分别列出 Windows、macOS 和 Linux 变体；不要添加 `node`、`python`、`java` 等通用运行时进程。
+- `scope` 默认为 `global`，中国 AI 服务设置为 `cn`。
+- `categories` 按用途填写，可选 `coding`、`model`、`media`，例如 `categories: [coding, model]`。没有合适的分类时省略。
+- `processName` 只列出各平台已确认的进程名，精确匹配。不要添加 `node`、`python`、`java` 等通用运行时。
 
-Provider 默认属于 `global`。中国 AI API 平台请显式设置 `scope: cn`；同一个 provider 的完整域名都保留在 provider 规则中。`all` 聚合全部 provider，`global` 和 `cn` 按 scope 隔离，`coding` / `model` / `media` 场景聚合仅包含 `global` provider。
+新增服务时，同步更新 README 的[支持的服务](README.md#支持的服务)列表。
 
-如果有公开规则来源，可以放到 `sources` 里自动同步：
-
-```yaml
-sources:
-  - name: v2fly
-    type: remote-text
-    url: https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/data/foo-ai
-    parser: domain-list-community
-groups:
-  - name: Core
-    fromSource: true
-```
+如需同步上游规则，在 `sources` 中配置来源，并在对应的分组中设置 `fromSource: true`，参见 [字节跳动中国区配置](data/sources/bytedance-ai-cn.yaml)。
 
 常用 parser：
 
@@ -63,11 +54,13 @@ pnpm generate
 pnpm status
 ```
 
-新增 provider 时，同时更新 `README.md` 的规则覆盖范围列表。
+只调试单个服务时，可依次运行 `pnpm sync --provider openai` 和 `pnpm generate --provider openai`。局部生成不会更新合集，提交前请运行完整检查。
+
+如果 `pnpm guard` 报错，请对照上游和生成结果排查误删或误匹配。
 
 ## 新增客户端格式
 
 1. 在 `scripts/types.ts` 的 `formats` 里加入格式名。
 2. 在 `scripts/generators/index.ts` 增加渲染逻辑。
 3. 在 `tests/generators.test.ts` 加断言。
-4. 更新 README 的客户端格式列表。
+4. 在 README 的[规则订阅](README.md#规则订阅)中补充订阅地址。
