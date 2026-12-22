@@ -2,13 +2,12 @@
 # Aggregated coding AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# Agent Client Protocol / Core
+HOST-SUFFIX,agentclientprotocol.com,coding
+
 # Alibaba AI / Core
 HOST,bailian.console.aliyun.com,coding
-HOST,dashscope-intl.aliyuncs.com,coding
-HOST,dashscope.aliyuncs.com,coding
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,coding
-HOST,token-plan.ap-southeast-1.maas.aliyuncs.com,coding
-HOST,token-plan.cn-beijing.maas.aliyuncs.com,coding
 HOST,token-plan.maas.qianwenaiapi.com,coding
 HOST,token-plan.maas.qwencloudapi.com,coding
 HOST-SUFFIX,qianwen.aliyun.com,coding
@@ -21,6 +20,31 @@ HOST-SUFFIX,qwen.com,coding
 HOST-SUFFIX,qwenlm.ai,coding
 HOST-SUFFIX,tongyi.aliyun.com,coding
 HOST-SUFFIX,tongyi.com,coding
+
+# Alibaba AI / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,coding
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,coding
+HOST,dashscope-intl.aliyuncs.com,coding
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,coding
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,coding
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,coding
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,coding
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,coding
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,coding
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,coding
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,coding
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,coding
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,coding
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,coding
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,coding
+HOST,dashscope-us.aliyuncs.com,coding
+HOST,dashscope.aliyuncs.com,coding
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,coding
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,coding
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,coding
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,coding
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,coding
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,coding
 
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,coding
@@ -68,10 +92,8 @@ IP-ASN,399358,coding,no-resolve
 HOST,anthropic-com.ghost.io,coding
 HOST,anthropic.auth0.com,coding
 HOST,anthropic.com.cdn.cloudflare.net,coding
-HOST,browser-intake-us5-datadoghq.com,coding
 HOST,cdn.growthbook.io,coding
 HOST,cdn.usefathom.com,coding
-HOST,http-intake.logs.us5.datadoghq.com,coding
 HOST,servd-anthropic-website.b-cdn.net,coding
 HOST,storage.googleapis.com,coding
 HOST-SUFFIX,ant.dev,coding
@@ -86,7 +108,6 @@ HOST-SUFFIX,lcicat.org,coding
 HOST-SUFFIX,lcicollections.org,coding
 HOST-SUFFIX,mcpservertest.online,coding
 HOST-SUFFIX,muthos.com,coding
-HOST-SUFFIX,sentry.io,coding
 HOST-SUFFIX,sillylittleguy.org,coding
 HOST-SUFFIX,statsigapi.net,coding
 HOST-KEYWORD,datadog,coding
@@ -140,6 +161,7 @@ HOST-SUFFIX,trae.guru,coding
 HOST-SUFFIX,yoma.cn,coding
 
 # ByteDance AI (China) / Discovered
+HOST-SUFFIX,coze-dns-01.com,coding
 HOST-SUFFIX,coze.email,coding
 HOST-SUFFIX,coze.site,coding
 HOST-SUFFIX,cozetest.cn,coding
@@ -232,6 +254,7 @@ HOST-SUFFIX,dify.ai,coding
 HOST-SUFFIX,factory.ai,coding
 
 # Google AI / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,coding
 HOST-SUFFIX,ai.google.dev,coding
 HOST-SUFFIX,ai.studio,coding
 HOST-SUFFIX,aistudio.google.com,coding
@@ -337,6 +360,10 @@ HOST-SUFFIX,lovable.dev,coding
 HOST-SUFFIX,manus.im,coding
 HOST-SUFFIX,manuscdn.com,coding
 
+# MCP World / Core
+HOST,mcpworld.bdstatic.com,coding
+HOST-SUFFIX,mcpworld.com,coding
+
 # Meta AI / Core
 HOST,ai.developer.meta.com,coding
 HOST,developer.meta.com,coding
@@ -354,6 +381,9 @@ HOST-SUFFIX,vibes.ai,coding
 
 # Baidu Miaoda / Core
 HOST-SUFFIX,miaoda.cn,coding
+
+# Baidu Miaoda / Discovered
+HOST-SUFFIX,appmiaoda.com,coding
 
 # Moonshot AI / Core
 HOST-SUFFIX,kimi.ai,coding
@@ -422,6 +452,9 @@ HOST-SUFFIX,opencode.ai,coding
 # OpenSpec / Core
 HOST-SUFFIX,openspec.dev,coding
 
+# Plannotator / Core
+HOST-SUFFIX,plannotator.ai,coding
+
 # Qoder / Core
 HOST-SUFFIX,qoder.com,coding
 
@@ -450,6 +483,15 @@ HOST-SUFFIX,codeium.com,coding
 HOST-SUFFIX,codeiumdata.com,coding
 HOST-SUFFIX,windsurf.build,coding
 HOST-SUFFIX,windsurf.com,coding
+
+# xAI / Core
+HOST-SUFFIX,grok.com,coding
+HOST-SUFFIX,grok.x.com,coding
+HOST-SUFFIX,grokbot.com,coding
+HOST-SUFFIX,grokipedia.com,coding
+HOST-SUFFIX,grokusercontent.com,coding
+HOST-SUFFIX,spacexsi.com,coding
+HOST-SUFFIX,x.ai,coding
 
 # Zed / Core
 HOST-SUFFIX,zed.dev,coding

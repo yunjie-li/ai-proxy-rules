@@ -3,13 +3,20 @@
   "rules": [
     {
       "domain": [
-        "ark.cn-beijing.volces.com"
+        "ark-acg-cn-beijing.tos-cn-beijing.volces.com",
+        "ark-content-generation-cn-beijing.tos-cn-beijing.volces.com",
+        "ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com",
+        "ark.cn-beijing.volces.com",
+        "openspeech.bytedance.com",
+        "voice.cn-beijing.volces.com"
       ]
     },
     {
       "domain_suffix": [
         "doubao-dev.com",
-        "doubao.com"
+        "doubao.com",
+        "doubaoapps.com",
+        "doubaocdn.com"
       ]
     }
   ]

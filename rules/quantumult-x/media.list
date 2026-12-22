@@ -6,8 +6,60 @@
 HOST-SUFFIX,firefly.adobe.com,media
 HOST-SUFFIX,firefly.adobe.io,media
 
+# AISpeech DUI / Core
+HOST-SUFFIX,dui.ai,media
+HOST-SUFFIX,duiopen.com,media
+
+# AIVA / Core
+HOST-SUFFIX,aiva.ai,media
+
+# Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
+HOST,nls-gateway-cn-beijing.aliyuncs.com,media
+HOST,nls-gateway-cn-shanghai.aliyuncs.com,media
+HOST,nls-gateway-cn-shenzhen.aliyuncs.com,media
+
+# Alibaba Cloud Intelligent Speech Interaction / Authentication
+HOST,nls-meta.cn-shanghai.aliyuncs.com,media
+
+# Azure Speech / Studio
+HOST,speech.azure.us,media
+HOST,speech.microsoft.com,media
+
+# Azure Speech / Speech Synthesis
+HOST-SUFFIX,customvoice.api.speech.microsoft.com,media
+HOST-SUFFIX,tts.speech.azure.us,media
+HOST-SUFFIX,tts.speech.microsoft.com,media
+HOST-SUFFIX,voice.speech.microsoft.com,media
+
+# Azure Speech (China) / Studio
+HOST,speech.azure.cn,media
+
+# Azure Speech (China) / Speech Synthesis
+HOST-SUFFIX,tts.speech.azure.cn,media
+
+# Baidu Speech / Speech Synthesis
+HOST,aip.baidubce.com,media
+HOST,tsn.baidu.com,media
+
+# Beatoven.ai / Core
+HOST-SUFFIX,beatoven.ai,media
+
+# Beatoven.ai / Sound Effects
+HOST,prompt-to-audio.lovable.app,media
+
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,media
+
+# BytePlus ModelArk / Core
+HOST,ark.ap-southeast.bytepluses.com,media
+
+# BytePlus ModelArk / Generated Media
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,media
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,media
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,media
+
+# Cartesia / Core
+HOST-SUFFIX,cartesia.ai,media
 
 # Civitai / Core
 HOST-SUFFIX,civitai.com,media
@@ -17,27 +69,170 @@ HOST-SUFFIX,clipdrop.co,media
 
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,media
+HOST-SUFFIX,comfyci.org,media
 HOST-SUFFIX,comfyregistry.org,media
+HOST-SUFFIX,oystermercury.top,media
+
+# Deepgram / Core
+HOST-SUFFIX,deepgram.com,media
 
 # Descript / Core
 HOST-SUFFIX,descript.com,media
+
+# DomoAI / Core
+HOST,img-1336283408.cos.accelerate.myqcloud.com,media
+HOST-SUFFIX,domoai.app,media
+HOST-SUFFIX,domoai.com,media
+
+# Dreamina / Core
+HOST-SUFFIX,dreamina.capcut.com,media
+
+# Dreamina / Resources
+HOST,commerce-api-sg.capcut.com,media
+HOST,edit-api-sg.capcut.com,media
+HOST,frontier-sg.capcut.com,media
+HOST,p16-dreamina-sign-sg.ibyteimg.com,media
+HOST,p16-seeyou-sg.ibyteimg.com,media
+HOST,p19-dreamina-sign-sg.ibyteimg.com,media
+HOST,sf16-web-login-neutral.capcutstatic.com,media
+HOST,sf16-web-tos-buz.capcutstatic.com,media
+HOST,v16-cc.capcut.com,media
+
+# Dubverse / Core
+HOST-SUFFIX,dubverse.ai,media
+
+# DupDub / Core
+HOST-SUFFIX,dupdub.com,media
 
 # ElevenLabs / Core
 HOST-SUFFIX,elevenlabs.com,media
 HOST-SUFFIX,elevenlabs.io,media
 HOST-SUFFIX,elevenlabsusercontent.com,media
 
+# ElevenLabs / ElevenMusic
+HOST-SUFFIX,elevenmusic.io,media
+
+# fal.ai / Core
+HOST-SUFFIX,fal.ai,media
+HOST-SUFFIX,fal.media,media
+HOST-SUFFIX,fal.run,media
+HOST-SUFFIX,falrun.com,media
+
+# Fish Audio / Core
+HOST-SUFFIX,fish.audio,media
+
+# Flova / Core
+HOST-SUFFIX,flova.ai,media
+
+# Google Flow / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,media
+HOST,labs.google,media
+HOST-SUFFIX,aisandbox-pa.googleapis.com,media
+HOST-SUFFIX,flow.google,media
+HOST-SUFFIX,flow.google.com,media
+
+# Google Flow Music / Core
+HOST-SUFFIX,flowmusic.app,media
+HOST-SUFFIX,producer.ai,media
+HOST-SUFFIX,riffusion.com,media
+
+# Google Cloud Text-to-Speech / Core
+HOST,asia-northeast1-texttospeech.googleapis.com,media
+HOST,asia-southeast1-texttospeech.googleapis.com,media
+HOST,content-texttospeech.googleapis.com,media
+HOST,content-texttospeech.mtls.googleapis.com,media
+HOST,eu-texttospeech.googleapis.com,media
+HOST,europe-west2-texttospeech.googleapis.com,media
+HOST,northamerica-northeast1-texttospeech.googleapis.com,media
+HOST,texttospeech.googleapis.com,media
+HOST,texttospeech.mtls.googleapis.com,media
+HOST,us-central1-texttospeech.googleapis.com,media
+HOST,us-texttospeech.googleapis.com,media
+
+# Hailuo AI / Core
+HOST-SUFFIX,hailuoai.video,media
+
+# Haimian Music / Core
+HOST-SUFFIX,haimian.com,media
+HOST-SUFFIX,haimianyinyue.com,media
+
+# HappyHorse / Core
+HOST-SUFFIX,happyhorse.com,media
+HOST-SUFFIX,happywan.com,media
+
+# HappyHorse (China) / Core
+HOST-SUFFIX,aorizon.cn,media
+HOST-SUFFIX,happyhorse.cn,media
+HOST-SUFFIX,happyshrimp.cn,media
+HOST-SUFFIX,happywan.cn,media
+HOST-SUFFIX,sleeplesshorizon.cn,media
+
 # HeyGen / Core
+HOST-SUFFIX,heygen.ai,media
 HOST-SUFFIX,heygen.com,media
+
+# Higgsfield / Core
+HOST,images.higgs.ai,media
+HOST-SUFFIX,higgsfield.ai,media
 
 # Ideogram / Core
 HOST-SUFFIX,ideogram.ai,media
+
+# iFLYTEK Voice / Studio
+HOST,avatarcdn.xfyousheng.com,media
+HOST,openstorage.xfyousheng.com,media
+HOST,peiyin.xunfei.cn,media
+HOST,static-openstorage.xfyousheng.com,media
+
+# iFLYTEK Voice / Speech Synthesis
+HOST,api-dx.xf-yun.com,media
+HOST,cbm01.cn-huabei-1.xf-yun.com,media
+HOST,tts-api.xfyun.cn,media
+
+# iFLYTEK Voice / Voice Cloning
+HOST,avatar-hci.xfyousheng.com,media
+HOST,cn-huabei-1.xf-yun.com,media
+HOST,opentrain.xfyousheng.com,media
+
+# InVideo / Core
+HOST-SUFFIX,invideo.io,media
+
+# Jimeng AI / Core
+HOST-SUFFIX,jimeng.jianying.com,media
+
+# Jimeng AI / Resources
+HOST,frontier.jianying.com,media
+HOST,lf3-lv-buz.vlabstatic.com,media
+HOST,p11-artist-safe-sign.byteimg.com,media
+HOST,p11-dreamina-safe-sign.byteimg.com,media
+HOST,p11-seeyou-cn.byteimg.com,media
+HOST,p26-artist-safe-sign.byteimg.com,media
+HOST,p26-dreamina-safe-sign.byteimg.com,media
+HOST,p26-dreamina-sign.byteimg.com,media
+HOST,p3-artist-safe-sign.byteimg.com,media
+HOST,p3-dreamina-safe-sign.byteimg.com,media
+HOST,p3-dreamina-sign.byteimg.com,media
+HOST,p9-dreamina-sign.byteimg.com,media
+HOST,v3-artist.vlabvod.com,media
+HOST,v6-artist.vlabvod.com,media
+
+# Kie.ai / Core
+HOST-SUFFIX,kie.ai,media
+
+# Kie.ai / Resources
+HOST,kieai.redpandaai.co,media
+HOST,static.aiquickdraw.com,media
+HOST,tempfile.aiquickdraw.com,media
+HOST,tempfile.redpandaai.co,media
 
 # Kling AI / Core
 HOST-SUFFIX,kechuangai.com,media
 HOST-SUFFIX,kling-ai.com,media
 HOST-SUFFIX,kling.ai,media
 HOST-SUFFIX,klingai.com,media
+
+# Krea / Core
+HOST-SUFFIX,krea.ai,media
 
 # Leonardo AI / Core
 HOST-SUFFIX,leonardo.ai,media
@@ -51,16 +246,32 @@ HOST-SUFFIX,libtv.com,media
 HOST,liblibai-online.liblib.cloud,media
 HOST,liblibai-web-static.liblib.cloud,media
 
+# Loudly / Core
+HOST-SUFFIX,loudly.com,media
+
+# LoudMe / Core
+HOST-SUFFIX,loudme.ai,media
+
 # Lovart / Core
 HOST-SUFFIX,lovart.ai,media
 
+# LTX Studio / Core
+HOST-SUFFIX,ltx.io,media
+HOST-SUFFIX,ltx.studio,media
+
 # Luma AI / Core
+HOST-SUFFIX,cdn-luma.com,media
 HOST-SUFFIX,lumalabs.ai,media
+
+# Magnific / Core
+HOST-SUFFIX,magnific.ai,media
+HOST-SUFFIX,magnific.com,media
 
 # Midjourney / Core
 HOST-SUFFIX,midjourney.com,media
 
 # MiniMax / Core
+HOST,cdn.hailuo.ai,media
 HOST,filecdn.minimax.chat,media
 HOST-SUFFIX,hailuoai.com,media
 HOST-SUFFIX,minimax.cn,media
@@ -68,21 +279,135 @@ HOST-SUFFIX,minimax.io,media
 HOST-SUFFIX,minimaxi.com,media
 HOST-SUFFIX,xingyeai.com,media
 
+# Moyin / Core
+HOST-SUFFIX,moyin.com,media
+
+# Moyin / Resources
+HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,media
+
+# Mureka / Core
+HOST-SUFFIX,mureka.ai,media
+
+# Mureka (China) / Core
+HOST-SUFFIX,mureka.cn,media
+
+# Murf AI / Core
+HOST-SUFFIX,murf.ai,media
+
+# MusicBuddy / Core
+HOST-SUFFIX,musicbuddy.cn,media
+
+# MusicBuddy / Resources
+HOST-SUFFIX,tencentmusic.com,media
+
+# MusicGPT / Core
+HOST-SUFFIX,musicgpt.com,media
+
+# NetEase Tianyin / Core
+HOST-SUFFIX,music.163.com,media
+HOST-SUFFIX,tianyin.163.com,media
+
+# NetEase Tianyin / Resources
+HOST,nie.res.netease.com,media
+HOST,nos.netease.com,media
+HOST,tianyin.nos-jd.163yun.com,media
+HOST,vodkgeyttp9c.vod.126.net,media
+HOST-SUFFIX,music.126.net,media
+
+# Noiz AI / Core
+HOST-SUFFIX,noiz.ai,media
+
+# NoteGPT / Core
+HOST-SUFFIX,notegpt.io,media
+HOST-SUFFIX,notegpt.jp,media
+
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,media
+
+# OiiOii / Core
+HOST,static-oiioii-sg.hogiai.cn,media
+HOST-SUFFIX,oiioii.ai,media
+HOST-SUFFIX,oiioii.art,media
+HOST-SUFFIX,oiioii.tv,media
+
 # OpenArt / Core
 HOST-SUFFIX,openart.ai,media
+
+# Peiyine / Core
+HOST-SUFFIX,peiyine.com,media
+
+# Peiyine / Studio
+HOST,biz.peiyinapp.com,media
+HOST,iflytts.oss-cn-qingdao.aliyuncs.com,media
+HOST,txcdn.peiyinapp.com,media
+HOST,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com,media
+
+# Peiyin Shenqi / Core
+HOST-SUFFIX,peiyinshenqi.club,media
+HOST-SUFFIX,peiyinshenqi.com,media
+
+# Peiyin Shenqi / Resources
+HOST,peiyinshenqi-1254161078.file.myqcloud.com,media
 
 # Pika / Core
 HOST-SUFFIX,pika.art,media
 
+# PixVerse / Core
+HOST-SUFFIX,pixverse.ai,media
+
+# Rask AI / Core
+HOST-SUFFIX,rask.ai,media
+
 # Recraft / Core
 HOST-SUFFIX,recraft.ai,media
+
+# Replicate / Core
+HOST-SUFFIX,replicate.com,media
+HOST-SUFFIX,replicate.delivery,media
+HOST-SUFFIX,replicateassets.com,media
 
 # Runway / Core
 HOST-SUFFIX,runway.com,media
 HOST-SUFFIX,runwayml.com,media
 
+# Runway / Resources
+HOST,dnznrvs05pmza.cloudfront.net,media
+HOST,runway-static-assets.s3.amazonaws.com,media
+
+# SeaArt AI / Core
+HOST-SUFFIX,seaart.ai,media
+HOST-SUFFIX,seaart.me,media
+
+# Seko / Core
+HOST,seko-resource.sensetime.com,media
+HOST-SUFFIX,seko.sensetime.com,media
+
+# SenseAvatar / Core
+HOST,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com,media
+HOST,senseavatar.sensetime.com,media
+HOST-SUFFIX,senseavatar.ai,media
+HOST-SUFFIX,senseavatar.com,media
+
+# Shunjing AI / Core
+HOST,shunjingai.oss-cn-chengdu.aliyuncs.com,media
+HOST-SUFFIX,shunjing.xin,media
+
+# SkyReels / Core
+HOST-SUFFIX,skyreels.ai,media
+
+# SOUNDRAW / Core
+HOST-SUFFIX,soundraw.io,media
+
+# Speechify / Core
+HOST-SUFFIX,speechify.ai,media
+HOST-SUFFIX,speechify.com,media
+
+# Speechify / Reader
+HOST,us-central1-speechifymobile.cloudfunctions.net,media
+
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,media
+HOST-SUFFIX,stableaudio.com,media
 
 # Suno / Core
 HOST-SUFFIX,suno.ai,media
@@ -90,6 +415,16 @@ HOST-SUFFIX,suno.com,media
 
 # Synthesia / Core
 HOST-SUFFIX,synthesia.io,media
+
+# SYNTX / Core
+HOST-SUFFIX,syntx.ai,media
+
+# TapNow / Core
+HOST-SUFFIX,tapnow.ai,media
+HOST-SUFFIX,tapnow.plus,media
+
+# TapNow (China) / Core
+HOST-SUFFIX,tapnow.top,media
 
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,media
@@ -100,5 +435,140 @@ HOST-SUFFIX,hunyuan.tencent.com,media
 HOST-SUFFIX,yuanbao.tencent.com,media
 HOST-SUFFIX,yuanqi.tencent.com,media
 
+# Tencent Cloud Speech / Speech Synthesis
+HOST,tts.ap-bangkok.tencentcloudapi.com,media
+HOST,tts.ap-beijing.tencentcloudapi.com,media
+HOST,tts.ap-chengdu.tencentcloudapi.com,media
+HOST,tts.ap-chongqing.tencentcloudapi.com,media
+HOST,tts.ap-guangzhou.tencentcloudapi.com,media
+HOST,tts.ap-hongkong.tencentcloudapi.com,media
+HOST,tts.ap-jakarta.tencentcloudapi.com,media
+HOST,tts.ap-nanjing.tencentcloudapi.com,media
+HOST,tts.ap-seoul.tencentcloudapi.com,media
+HOST,tts.ap-shanghai-fsi.tencentcloudapi.com,media
+HOST,tts.ap-shanghai.tencentcloudapi.com,media
+HOST,tts.ap-shenzhen-fsi.tencentcloudapi.com,media
+HOST,tts.ap-singapore.tencentcloudapi.com,media
+HOST,tts.ap-tokyo.tencentcloudapi.com,media
+HOST,tts.cloud.tencent.com,media
+HOST,tts.eu-frankfurt.tencentcloudapi.com,media
+HOST,tts.intl.tencentcloudapi.com,media
+HOST,tts.na-ashburn.tencentcloudapi.com,media
+HOST,tts.na-siliconvalley.tencentcloudapi.com,media
+HOST,tts.sa-saopaulo.tencentcloudapi.com,media
+HOST,tts.tencentcloudapi.com,media
+
+# Tencent Cloud Speech / Voice Cloning
+HOST,vrs.ap-bangkok.tencentcloudapi.com,media
+HOST,vrs.ap-beijing.tencentcloudapi.com,media
+HOST,vrs.ap-chengdu.tencentcloudapi.com,media
+HOST,vrs.ap-chongqing.tencentcloudapi.com,media
+HOST,vrs.ap-guangzhou.tencentcloudapi.com,media
+HOST,vrs.ap-hongkong.tencentcloudapi.com,media
+HOST,vrs.ap-jakarta.tencentcloudapi.com,media
+HOST,vrs.ap-nanjing.tencentcloudapi.com,media
+HOST,vrs.ap-seoul.tencentcloudapi.com,media
+HOST,vrs.ap-shanghai-fsi.tencentcloudapi.com,media
+HOST,vrs.ap-shanghai.tencentcloudapi.com,media
+HOST,vrs.ap-shenzhen-fsi.tencentcloudapi.com,media
+HOST,vrs.ap-singapore.tencentcloudapi.com,media
+HOST,vrs.ap-tokyo.tencentcloudapi.com,media
+HOST,vrs.eu-frankfurt.tencentcloudapi.com,media
+HOST,vrs.na-ashburn.tencentcloudapi.com,media
+HOST,vrs.na-siliconvalley.tencentcloudapi.com,media
+HOST,vrs.sa-saopaulo.tencentcloudapi.com,media
+HOST,vrs.tencentcloudapi.com,media
+
+# TopView / Core
+HOST,aigc.s3.amazonaws.com,media
+HOST-SUFFIX,topview.ai,media
+HOST-SUFFIX,topviewai.app,media
+
+# Treblo / Core
+HOST-SUFFIX,sonauto.ai,media
+HOST-SUFFIX,treblo.com,media
+
+# Tripo / Core
+HOST-SUFFIX,tripo3d.ai,media
+
+# Tunee / Core
+HOST-SUFFIX,tunee.ai,media
+HOST-SUFFIX,tunee.net,media
+
+# Typecast / Core
+HOST-SUFFIX,typecast.ai,media
+
 # Udio / Core
 HOST-SUFFIX,udio.com,media
+
+# Vidnoz / Core
+HOST-SUFFIX,vidnoz.com,media
+
+# Vidu / Core
+HOST-SUFFIX,vidu.com,media
+HOST-SUFFIX,vidu.studio,media
+
+# Vidu (China) / Core
+HOST-SUFFIX,vidu.cn,media
+HOST-SUFFIX,vidu.zone,media
+
+# Viggle / Core
+HOST-SUFFIX,viggle.ai,media
+
+# Volcengine AI / Core
+HOST,ark.cn-beijing.volces.com,media
+HOST-SUFFIX,doubao.com,media
+
+# Volcengine AI / Doubao Voice
+HOST,openspeech.bytedance.com,media
+HOST,voice.cn-beijing.volces.com,media
+
+# Volcengine AI / Generated Media
+HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,media
+HOST,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,media
+HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,media
+
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,media
+HOST-SUFFIX,doubaoapps.com,media
+HOST-SUFFIX,doubaocdn.com,media
+
+# Wan / Core
+HOST,cdn.wanxai.com,media
+HOST-SUFFIX,wan.video,media
+
+# Wan (China) / Core
+HOST,cdn.wanx.aliyuncs.com,media
+HOST,wanx.biz.aliyun.com,media
+HOST,wanxiang.aliyun.com,media
+
+# Wan (China) / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,media
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,media
+HOST,dashscope-intl.aliyuncs.com,media
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,media
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,media
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,media
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,media
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,media
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,media
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,media
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,media
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,media
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,media
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,media
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,media
+HOST,dashscope-us.aliyuncs.com,media
+HOST,dashscope.aliyuncs.com,media
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,media
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,media
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,media
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,media
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,media
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,media
+
+# WaveSpeedAI / Core
+HOST-SUFFIX,wavespeed.ai,media
+
+# Xinghui / Core
+HOST-SUFFIX,butterflyai.cn,media

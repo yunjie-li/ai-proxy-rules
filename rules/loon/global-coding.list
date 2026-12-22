@@ -2,6 +2,9 @@
 # Aggregated global coding AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# Agent Client Protocol / Core
+DOMAIN-SUFFIX,agentclientprotocol.com
+
 # Amazon Q Developer / Core
 DOMAIN,aws-language-servers.us-east-1.amazonaws.com
 DOMAIN,aws-toolkit-language-servers.amazonaws.com
@@ -53,10 +56,8 @@ IP-ASN,399358,no-resolve
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
-DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
-DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,ant.dev
@@ -71,7 +72,6 @@ DOMAIN-SUFFIX,lcicat.org
 DOMAIN-SUFFIX,lcicollections.org
 DOMAIN-SUFFIX,mcpservertest.online
 DOMAIN-SUFFIX,muthos.com
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-KEYWORD,datadog
@@ -184,6 +184,7 @@ DOMAIN-SUFFIX,dify.ai
 DOMAIN-SUFFIX,factory.ai
 
 # Google AI / Core
+DOMAIN,aisandbox-pa-webchannel.clients6.google.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
@@ -352,6 +353,9 @@ DOMAIN-SUFFIX,opencode.ai
 # OpenSpec / Core
 DOMAIN-SUFFIX,openspec.dev
 
+# Plannotator / Core
+DOMAIN-SUFFIX,plannotator.ai
+
 # Qoder / Core
 DOMAIN-SUFFIX,qoder.com
 
@@ -383,6 +387,15 @@ DOMAIN-SUFFIX,windsurf.com
 PROCESS-NAME,Windsurf
 PROCESS-NAME,Windsurf.exe
 PROCESS-NAME,windsurf
+
+# xAI / Core
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,spacexsi.com
+DOMAIN-SUFFIX,x.ai
 
 # Zed / Core
 DOMAIN-SUFFIX,zed.dev

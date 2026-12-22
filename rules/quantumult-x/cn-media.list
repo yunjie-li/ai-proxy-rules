@@ -2,6 +2,74 @@
 # Aggregated cn media AI provider rules.
 # https://github.com/VPSDance/ai-proxy-rules
 
+# AISpeech DUI / Core
+HOST-SUFFIX,dui.ai,cn-media
+HOST-SUFFIX,duiopen.com,cn-media
+
+# Alibaba Cloud Intelligent Speech Interaction / Speech Synthesis
+HOST,nls-gateway-cn-beijing.aliyuncs.com,cn-media
+HOST,nls-gateway-cn-shanghai.aliyuncs.com,cn-media
+HOST,nls-gateway-cn-shenzhen.aliyuncs.com,cn-media
+
+# Alibaba Cloud Intelligent Speech Interaction / Authentication
+HOST,nls-meta.cn-shanghai.aliyuncs.com,cn-media
+
+# Azure Speech (China) / Studio
+HOST,speech.azure.cn,cn-media
+
+# Azure Speech (China) / Speech Synthesis
+HOST-SUFFIX,tts.speech.azure.cn,cn-media
+
+# Baidu Speech / Speech Synthesis
+HOST,aip.baidubce.com,cn-media
+HOST,tsn.baidu.com,cn-media
+
+# Haimian Music / Core
+HOST-SUFFIX,haimian.com,cn-media
+HOST-SUFFIX,haimianyinyue.com,cn-media
+
+# HappyHorse (China) / Core
+HOST-SUFFIX,aorizon.cn,cn-media
+HOST-SUFFIX,happyhorse.cn,cn-media
+HOST-SUFFIX,happyshrimp.cn,cn-media
+HOST-SUFFIX,happywan.cn,cn-media
+HOST-SUFFIX,sleeplesshorizon.cn,cn-media
+
+# iFLYTEK Voice / Studio
+HOST,avatarcdn.xfyousheng.com,cn-media
+HOST,openstorage.xfyousheng.com,cn-media
+HOST,peiyin.xunfei.cn,cn-media
+HOST,static-openstorage.xfyousheng.com,cn-media
+
+# iFLYTEK Voice / Speech Synthesis
+HOST,api-dx.xf-yun.com,cn-media
+HOST,cbm01.cn-huabei-1.xf-yun.com,cn-media
+HOST,tts-api.xfyun.cn,cn-media
+
+# iFLYTEK Voice / Voice Cloning
+HOST,avatar-hci.xfyousheng.com,cn-media
+HOST,cn-huabei-1.xf-yun.com,cn-media
+HOST,opentrain.xfyousheng.com,cn-media
+
+# Jimeng AI / Core
+HOST-SUFFIX,jimeng.jianying.com,cn-media
+
+# Jimeng AI / Resources
+HOST,frontier.jianying.com,cn-media
+HOST,lf3-lv-buz.vlabstatic.com,cn-media
+HOST,p11-artist-safe-sign.byteimg.com,cn-media
+HOST,p11-dreamina-safe-sign.byteimg.com,cn-media
+HOST,p11-seeyou-cn.byteimg.com,cn-media
+HOST,p26-artist-safe-sign.byteimg.com,cn-media
+HOST,p26-dreamina-safe-sign.byteimg.com,cn-media
+HOST,p26-dreamina-sign.byteimg.com,cn-media
+HOST,p3-artist-safe-sign.byteimg.com,cn-media
+HOST,p3-dreamina-safe-sign.byteimg.com,cn-media
+HOST,p3-dreamina-sign.byteimg.com,cn-media
+HOST,p9-dreamina-sign.byteimg.com,cn-media
+HOST,v3-artist.vlabvod.com,cn-media
+HOST,v6-artist.vlabvod.com,cn-media
+
 # Kling AI / Core
 HOST-SUFFIX,kechuangai.com,cn-media
 HOST-SUFFIX,kling-ai.com,cn-media
@@ -18,12 +86,72 @@ HOST,liblibai-online.liblib.cloud,cn-media
 HOST,liblibai-web-static.liblib.cloud,cn-media
 
 # MiniMax / Core
+HOST,cdn.hailuo.ai,cn-media
 HOST,filecdn.minimax.chat,cn-media
 HOST-SUFFIX,hailuoai.com,cn-media
 HOST-SUFFIX,minimax.cn,cn-media
 HOST-SUFFIX,minimax.io,cn-media
 HOST-SUFFIX,minimaxi.com,cn-media
 HOST-SUFFIX,xingyeai.com,cn-media
+
+# Moyin / Core
+HOST-SUFFIX,moyin.com,cn-media
+
+# Moyin / Resources
+HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,cn-media
+
+# Mureka (China) / Core
+HOST-SUFFIX,mureka.cn,cn-media
+
+# MusicBuddy / Core
+HOST-SUFFIX,musicbuddy.cn,cn-media
+
+# MusicBuddy / Resources
+HOST-SUFFIX,tencentmusic.com,cn-media
+
+# NetEase Tianyin / Core
+HOST-SUFFIX,music.163.com,cn-media
+HOST-SUFFIX,tianyin.163.com,cn-media
+
+# NetEase Tianyin / Resources
+HOST,nie.res.netease.com,cn-media
+HOST,nos.netease.com,cn-media
+HOST,tianyin.nos-jd.163yun.com,cn-media
+HOST,vodkgeyttp9c.vod.126.net,cn-media
+HOST-SUFFIX,music.126.net,cn-media
+
+# Peiyine / Core
+HOST-SUFFIX,peiyine.com,cn-media
+
+# Peiyine / Studio
+HOST,biz.peiyinapp.com,cn-media
+HOST,iflytts.oss-cn-qingdao.aliyuncs.com,cn-media
+HOST,txcdn.peiyinapp.com,cn-media
+HOST,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com,cn-media
+
+# Peiyin Shenqi / Core
+HOST-SUFFIX,peiyinshenqi.club,cn-media
+HOST-SUFFIX,peiyinshenqi.com,cn-media
+
+# Peiyin Shenqi / Resources
+HOST,peiyinshenqi-1254161078.file.myqcloud.com,cn-media
+
+# Seko / Core
+HOST,seko-resource.sensetime.com,cn-media
+HOST-SUFFIX,seko.sensetime.com,cn-media
+
+# SenseAvatar / Core
+HOST,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com,cn-media
+HOST,senseavatar.sensetime.com,cn-media
+HOST-SUFFIX,senseavatar.ai,cn-media
+HOST-SUFFIX,senseavatar.com,cn-media
+
+# Shunjing AI / Core
+HOST,shunjingai.oss-cn-chengdu.aliyuncs.com,cn-media
+HOST-SUFFIX,shunjing.xin,cn-media
+
+# TapNow (China) / Core
+HOST-SUFFIX,tapnow.top,cn-media
 
 # Tencent AI / Core
 HOST,api.hunyuan.cloud.tencent.com,cn-media
@@ -33,3 +161,102 @@ HOST,tokenhub.tencentmaas.com,cn-media
 HOST-SUFFIX,hunyuan.tencent.com,cn-media
 HOST-SUFFIX,yuanbao.tencent.com,cn-media
 HOST-SUFFIX,yuanqi.tencent.com,cn-media
+
+# Tencent Cloud Speech / Speech Synthesis
+HOST,tts.ap-bangkok.tencentcloudapi.com,cn-media
+HOST,tts.ap-beijing.tencentcloudapi.com,cn-media
+HOST,tts.ap-chengdu.tencentcloudapi.com,cn-media
+HOST,tts.ap-chongqing.tencentcloudapi.com,cn-media
+HOST,tts.ap-guangzhou.tencentcloudapi.com,cn-media
+HOST,tts.ap-hongkong.tencentcloudapi.com,cn-media
+HOST,tts.ap-jakarta.tencentcloudapi.com,cn-media
+HOST,tts.ap-nanjing.tencentcloudapi.com,cn-media
+HOST,tts.ap-seoul.tencentcloudapi.com,cn-media
+HOST,tts.ap-shanghai-fsi.tencentcloudapi.com,cn-media
+HOST,tts.ap-shanghai.tencentcloudapi.com,cn-media
+HOST,tts.ap-shenzhen-fsi.tencentcloudapi.com,cn-media
+HOST,tts.ap-singapore.tencentcloudapi.com,cn-media
+HOST,tts.ap-tokyo.tencentcloudapi.com,cn-media
+HOST,tts.cloud.tencent.com,cn-media
+HOST,tts.eu-frankfurt.tencentcloudapi.com,cn-media
+HOST,tts.intl.tencentcloudapi.com,cn-media
+HOST,tts.na-ashburn.tencentcloudapi.com,cn-media
+HOST,tts.na-siliconvalley.tencentcloudapi.com,cn-media
+HOST,tts.sa-saopaulo.tencentcloudapi.com,cn-media
+HOST,tts.tencentcloudapi.com,cn-media
+
+# Tencent Cloud Speech / Voice Cloning
+HOST,vrs.ap-bangkok.tencentcloudapi.com,cn-media
+HOST,vrs.ap-beijing.tencentcloudapi.com,cn-media
+HOST,vrs.ap-chengdu.tencentcloudapi.com,cn-media
+HOST,vrs.ap-chongqing.tencentcloudapi.com,cn-media
+HOST,vrs.ap-guangzhou.tencentcloudapi.com,cn-media
+HOST,vrs.ap-hongkong.tencentcloudapi.com,cn-media
+HOST,vrs.ap-jakarta.tencentcloudapi.com,cn-media
+HOST,vrs.ap-nanjing.tencentcloudapi.com,cn-media
+HOST,vrs.ap-seoul.tencentcloudapi.com,cn-media
+HOST,vrs.ap-shanghai-fsi.tencentcloudapi.com,cn-media
+HOST,vrs.ap-shanghai.tencentcloudapi.com,cn-media
+HOST,vrs.ap-shenzhen-fsi.tencentcloudapi.com,cn-media
+HOST,vrs.ap-singapore.tencentcloudapi.com,cn-media
+HOST,vrs.ap-tokyo.tencentcloudapi.com,cn-media
+HOST,vrs.eu-frankfurt.tencentcloudapi.com,cn-media
+HOST,vrs.na-ashburn.tencentcloudapi.com,cn-media
+HOST,vrs.na-siliconvalley.tencentcloudapi.com,cn-media
+HOST,vrs.sa-saopaulo.tencentcloudapi.com,cn-media
+HOST,vrs.tencentcloudapi.com,cn-media
+
+# Vidu (China) / Core
+HOST-SUFFIX,vidu.cn,cn-media
+HOST-SUFFIX,vidu.zone,cn-media
+
+# Volcengine AI / Core
+HOST,ark.cn-beijing.volces.com,cn-media
+HOST-SUFFIX,doubao.com,cn-media
+
+# Volcengine AI / Doubao Voice
+HOST,openspeech.bytedance.com,cn-media
+HOST,voice.cn-beijing.volces.com,cn-media
+
+# Volcengine AI / Generated Media
+HOST,ark-acg-cn-beijing.tos-cn-beijing.volces.com,cn-media
+HOST,ark-content-generation-cn-beijing.tos-cn-beijing.volces.com,cn-media
+HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,cn-media
+
+# Volcengine AI / Discovered
+HOST-SUFFIX,doubao-dev.com,cn-media
+HOST-SUFFIX,doubaoapps.com,cn-media
+HOST-SUFFIX,doubaocdn.com,cn-media
+
+# Wan (China) / Core
+HOST,cdn.wanx.aliyuncs.com,cn-media
+HOST,wanx.biz.aliyun.com,cn-media
+HOST,wanxiang.aliyun.com,cn-media
+
+# Wan (China) / DashScope
+HOST,cn-hongkong.dashscope.aliyuncs.com,cn-media
+HOST,dashscope-a717.oss-accelerate.aliyuncs.com,cn-media
+HOST,dashscope-intl.aliyuncs.com,cn-media
+HOST,dashscope-result-bj.oss-accelerate.aliyuncs.com,cn-media
+HOST,dashscope-result-bj.oss-cn-beijing.aliyuncs.com,cn-media
+HOST,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com,cn-media
+HOST,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com,cn-media
+HOST,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com,cn-media
+HOST,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com,cn-media
+HOST,dashscope-result-sh.oss-accelerate.aliyuncs.com,cn-media
+HOST,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com,cn-media
+HOST,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com,cn-media
+HOST,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com,cn-media
+HOST,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com,cn-media
+HOST,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com,cn-media
+HOST,dashscope-us.aliyuncs.com,cn-media
+HOST,dashscope.aliyuncs.com,cn-media
+HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,cn-hongkong.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,eu-central-1.maas.aliyuncs.com,cn-media
+HOST-SUFFIX,us-east-1.maas.aliyuncs.com,cn-media
+
+# Xinghui / Core
+HOST-SUFFIX,butterflyai.cn,cn-media

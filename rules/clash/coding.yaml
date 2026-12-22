@@ -3,13 +3,12 @@
 # https://github.com/VPSDance/ai-proxy-rules
 
 payload:
+  # Agent Client Protocol / Core
+  - DOMAIN-SUFFIX,agentclientprotocol.com
+
   # Alibaba AI / Core
   - DOMAIN,bailian.console.aliyun.com
-  - DOMAIN,dashscope-intl.aliyuncs.com
-  - DOMAIN,dashscope.aliyuncs.com
   - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-  - DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
-  - DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
   - DOMAIN,token-plan.maas.qianwenaiapi.com
   - DOMAIN,token-plan.maas.qwencloudapi.com
   - DOMAIN-SUFFIX,qianwen.aliyun.com
@@ -22,6 +21,31 @@ payload:
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
+
+  # Alibaba AI / DashScope
+  - DOMAIN,cn-hongkong.dashscope.aliyuncs.com
+  - DOMAIN,dashscope-a717.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-intl.aliyuncs.com
+  - DOMAIN,dashscope-result-bj.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-result-bj.oss-cn-beijing.aliyuncs.com
+  - DOMAIN,dashscope-result-cd.oss-cn-chengdu.aliyuncs.com
+  - DOMAIN,dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com
+  - DOMAIN,dashscope-result-hy.oss-cn-heyuan.aliyuncs.com
+  - DOMAIN,dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com
+  - DOMAIN,dashscope-result-sh.oss-accelerate.aliyuncs.com
+  - DOMAIN,dashscope-result-sh.oss-cn-shanghai.aliyuncs.com
+  - DOMAIN,dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com
+  - DOMAIN,dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com
+  - DOMAIN,dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
+  - DOMAIN,dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
+  - DOMAIN,dashscope-us.aliyuncs.com
+  - DOMAIN,dashscope.aliyuncs.com
+  - DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
 
   # Amazon Q Developer / Core
   - DOMAIN,aws-language-servers.us-east-1.amazonaws.com
@@ -74,10 +98,8 @@ payload:
   - DOMAIN,anthropic-com.ghost.io
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic.com.cdn.cloudflare.net
-  - DOMAIN,browser-intake-us5-datadoghq.com
   - DOMAIN,cdn.growthbook.io
   - DOMAIN,cdn.usefathom.com
-  - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,storage.googleapis.com
   - DOMAIN-SUFFIX,ant.dev
@@ -92,7 +114,6 @@ payload:
   - DOMAIN-SUFFIX,lcicollections.org
   - DOMAIN-SUFFIX,mcpservertest.online
   - DOMAIN-SUFFIX,muthos.com
-  - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,sillylittleguy.org
   - DOMAIN-SUFFIX,statsigapi.net
   - DOMAIN-KEYWORD,datadog
@@ -149,6 +170,7 @@ payload:
   - DOMAIN-SUFFIX,yoma.cn
 
   # ByteDance AI (China) / Discovered
+  - DOMAIN-SUFFIX,coze-dns-01.com
   - DOMAIN-SUFFIX,coze.email
   - DOMAIN-SUFFIX,coze.site
   - DOMAIN-SUFFIX,cozetest.cn
@@ -244,6 +266,7 @@ payload:
   - DOMAIN-SUFFIX,factory.ai
 
   # Google AI / Core
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
@@ -352,6 +375,10 @@ payload:
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
 
+  # MCP World / Core
+  - DOMAIN,mcpworld.bdstatic.com
+  - DOMAIN-SUFFIX,mcpworld.com
+
   # Meta AI / Core
   - DOMAIN,ai.developer.meta.com
   - DOMAIN,developer.meta.com
@@ -369,6 +396,9 @@ payload:
 
   # Baidu Miaoda / Core
   - DOMAIN-SUFFIX,miaoda.cn
+
+  # Baidu Miaoda / Discovered
+  - DOMAIN-SUFFIX,appmiaoda.com
 
   # Moonshot AI / Core
   - DOMAIN-SUFFIX,kimi.ai
@@ -444,6 +474,9 @@ payload:
   # OpenSpec / Core
   - DOMAIN-SUFFIX,openspec.dev
 
+  # Plannotator / Core
+  - DOMAIN-SUFFIX,plannotator.ai
+
   # Qoder / Core
   - DOMAIN-SUFFIX,qoder.com
 
@@ -475,6 +508,15 @@ payload:
   - PROCESS-NAME,Windsurf
   - PROCESS-NAME,Windsurf.exe
   - PROCESS-NAME,windsurf
+
+  # xAI / Core
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,x.ai
 
   # Zed / Core
   - DOMAIN-SUFFIX,zed.dev

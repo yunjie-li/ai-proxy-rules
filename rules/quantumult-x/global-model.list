@@ -38,10 +38,8 @@ IP-ASN,399358,global-model,no-resolve
 HOST,anthropic-com.ghost.io,global-model
 HOST,anthropic.auth0.com,global-model
 HOST,anthropic.com.cdn.cloudflare.net,global-model
-HOST,browser-intake-us5-datadoghq.com,global-model
 HOST,cdn.growthbook.io,global-model
 HOST,cdn.usefathom.com,global-model
-HOST,http-intake.logs.us5.datadoghq.com,global-model
 HOST,servd-anthropic-website.b-cdn.net,global-model
 HOST,storage.googleapis.com,global-model
 HOST-SUFFIX,ant.dev,global-model
@@ -56,7 +54,6 @@ HOST-SUFFIX,lcicat.org,global-model
 HOST-SUFFIX,lcicollections.org,global-model
 HOST-SUFFIX,mcpservertest.online,global-model
 HOST-SUFFIX,muthos.com,global-model
-HOST-SUFFIX,sentry.io,global-model
 HOST-SUFFIX,sillylittleguy.org,global-model
 HOST-SUFFIX,statsigapi.net,global-model
 HOST-KEYWORD,datadog,global-model
@@ -65,6 +62,14 @@ HOST-KEYWORD,sift,global-model
 
 # AnythingLLM / Core
 HOST-SUFFIX,anythingllm.com,global-model
+
+# BytePlus ModelArk / Core
+HOST,ark.ap-southeast.bytepluses.com,global-model
+
+# BytePlus ModelArk / Generated Media
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,global-model
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,global-model
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,global-model
 
 # Cerebras / Core
 HOST-SUFFIX,cerebras.ai,global-model
@@ -83,10 +88,17 @@ HOST-SUFFIX,cohere.com,global-model
 # DeepInfra / Core
 HOST-SUFFIX,deepinfra.com,global-model
 
+# fal.ai / Core
+HOST-SUFFIX,fal.ai,global-model
+HOST-SUFFIX,fal.media,global-model
+HOST-SUFFIX,fal.run,global-model
+HOST-SUFFIX,falrun.com,global-model
+
 # Fireworks AI / Core
 HOST-SUFFIX,fireworks.ai,global-model
 
 # Google AI / Core
+HOST,aisandbox-pa-webchannel.clients6.google.com,global-model
 HOST-SUFFIX,ai.google.dev,global-model
 HOST-SUFFIX,ai.studio,global-model
 HOST-SUFFIX,aistudio.google.com,global-model
@@ -159,6 +171,15 @@ HOST-SUFFIX,hf.co,global-model
 HOST-SUFFIX,hf.space,global-model
 HOST-SUFFIX,huggingface.co,global-model
 
+# Kie.ai / Core
+HOST-SUFFIX,kie.ai,global-model
+
+# Kie.ai / Resources
+HOST,kieai.redpandaai.co,global-model
+HOST,static.aiquickdraw.com,global-model
+HOST,tempfile.aiquickdraw.com,global-model
+HOST,tempfile.redpandaai.co,global-model
+
 # LMArena / Core
 HOST-SUFFIX,arena.ai,global-model
 HOST-SUFFIX,lmarena.ai,global-model
@@ -183,6 +204,9 @@ HOST-SUFFIX,vibes.ai,global-model
 
 # Mistral AI / Core
 HOST-SUFFIX,mistral.ai,global-model
+
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,global-model
 
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global-model
@@ -253,16 +277,46 @@ HOST-SUFFIX,turn.livekit.cloud,global-model
 # OpenRouter / Core
 HOST-SUFFIX,openrouter.ai,global-model
 
+# Perplexity / Core
+HOST,ppl-ai-file-upload.s3.amazonaws.com,global-model
+HOST,pplx-res.cloudinary.com,global-model
+HOST-SUFFIX,perplexity.ai,global-model
+HOST-SUFFIX,perplexity.com,global-model
+HOST-SUFFIX,pplx.ai,global-model
+
+# Poe / Core
+HOST-SUFFIX,poe.com,global-model
+HOST-SUFFIX,poecdn.net,global-model
+
 # Replicate / Core
 HOST-SUFFIX,replicate.com,global-model
 HOST-SUFFIX,replicate.delivery,global-model
+HOST-SUFFIX,replicateassets.com,global-model
 
 # Together AI / Core
 HOST-SUFFIX,together.ai,global-model
 HOST-SUFFIX,together.xyz,global-model
+
+# TypeSafe / Core
+HOST-SUFFIX,typesafe.ai,global-model
 
 # Vercel AI Gateway / Core
 HOST,ai-gateway.vercel.sh,global-model
 
 # Voyage AI / Core
 HOST-SUFFIX,voyageai.com,global-model
+
+# WaveSpeedAI / Core
+HOST-SUFFIX,wavespeed.ai,global-model
+
+# xAI / Core
+HOST-SUFFIX,grok.com,global-model
+HOST-SUFFIX,grok.x.com,global-model
+HOST-SUFFIX,grokbot.com,global-model
+HOST-SUFFIX,grokipedia.com,global-model
+HOST-SUFFIX,grokusercontent.com,global-model
+HOST-SUFFIX,spacexsi.com,global-model
+HOST-SUFFIX,x.ai,global-model
+
+# You.com / Core
+HOST-SUFFIX,you.com,global-model
